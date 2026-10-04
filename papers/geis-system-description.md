@@ -3,7 +3,7 @@
 ### A technical note on the design of a quantitative equity screener
 
 Marc Romero, independent researcher  
-Version 1.0, 27 September 2026
+Version 1.1, 3 October 2026
 
 *This is a system description, not a research paper. It covers what GEIS measures, how those measurements combine, and why I made the calls I made. The empirical work, the fidelity controls and the first measurement of predictive content, sits in a separate document, "Fidelity Controls for a Quantitative Equity Screener, and What They Do Not Prove". That one was written against an earlier build of this system and says so at the top.*
 
@@ -31,7 +31,7 @@ Nothing here is investment advice, a recommendation, or a solicitation. Section 
 | Target holding horizon | Swing, 2 to 12 weeks, with fundamental backing |
 | Persistence | Local SQLite, one dated snapshot per run |
 | Runtime | About 12 minutes for a full pass |
-| Test suite | 285 tests |
+| Test suite | 301 tests |
 
 ### 2.1 About the universe
 
@@ -50,6 +50,12 @@ A native scheduled task fires after the US close, which means the daily series r
 That constrains what can be rebuilt after the fact. Prices can be refetched from the provider; scores cannot, because a score depends on the fundamentals as they stood on that date. The design answer is not to fill the difference but to publish on a cadence that does not depend on it.
 
 So the public record is weekly rather than daily. It is unaffected by the sampling of the underlying series, and it matches the 2 to 12 week horizon the system targets in any case.
+
+A Friday run executed over the weekend reads live, not as of Friday. The distinction decides whether the fundamentals go through the 75-day reporting lag of 5.2, and it is worth stating because it moves the ranking. The lag exists to approximate what was public on a past date when I have no record of when each filing landed. Between Friday's close and Monday's open there is nothing to approximate: the market has not reopened, so the newest stored close is Friday's and the newest ownership reading predates it, and the fundamentals in the database are the ones that were there on Friday. Applying the lag in that window would discard results that are genuinely public — NVIDIA's quarter ended 31 July and the lag treats it as unpublished until 14 October — and with them the earnings factor for 69 companies.
+
+So the rule is narrow. Inputs are read live when the run date is today, and when the run date is the most recent trading day and today is not one. Everything else is a reconstruction and reads as of its date: once the market reopens on Monday, Friday is the past again. One function decides it, and the scoring pass, the fidelity gate and the factsheet exporter all call that one.
+
+The date on the row is a separate matter from how its inputs were read, and conflating the two is how a Friday snapshot ends up filed under Saturday.
 
 ---
 
@@ -302,5 +308,7 @@ Sloan, R. G. (1996). Do stock prices fully reflect information in accruals and c
 ---
 
 *Versioned. When the methodology changes materially I publish a new version with a dated changelog, so any ranking can be read against the specification that produced it.*
+
+v1.1, 3 October 2026. A Friday run executed over the weekend now reads its inputs live instead of as of Friday, which is set out at the end of 2.2. **No figure already published changes**: the 25 September snapshot is a reconstruction of a past date and still reads as of that date, so its ranking is untouched. What changes is any run of the most recent trading day carried out before the market reopens, where the previous rule applied a reporting lag it had no reason to apply. The rule had been written three times in the codebase, once per caller, and the copies had drifted; it now exists once. The suite went from 285 tests to 301, eight of them pinning this rule.
 
 v1.0, 27 September 2026. First published specification, and the one the forward record in `track-record/` starts from. Rule 5 of Section 8 applies from that first snapshot onward.

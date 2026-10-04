@@ -1,0 +1,11 @@
+date,rank,ticker,name,close,currency,investment_score,tier,company_type,factor_coverage,low_coverage
+2026-10-02,1,STX,Seagate Technology Holdings plc,848.989990234375,USD,87.83,Elite,compounder,0.98,0
+2026-10-02,2,FTNT,"Fortinet, Inc.",180.9499969482422,USD,83.32,Strong,compounder,1.0,0
+2026-10-02,3,MU,"Micron Technology, Inc.",1074.8900146484375,USD,82.84,Strong,compounder,1.0,0
+2026-10-02,4,WDC,Western Digital Corporation,415.2900085449219,USD,82.77,Strong,compounder,1.0,0
+2026-10-02,5,NVDA,NVIDIA Corporation,233.9499969482422,USD,82.22,Strong,compounder,1.0,0
+2026-10-02,6,FIX,"Comfort Systems USA, Inc.",1728.010009765625,USD,81.96,Strong,compounder,1.0,0
+2026-10-02,7,ANET,"Arista Networks, Inc.",207.35000610351562,USD,79.95,Strong,compounder,1.0,0
+2026-10-02,8,TSM,Taiwan Semiconductor Manufacturing Company Limited,472.7799987792969,USD,79.27,Strong,compounder,1.0,0
+2026-10-02,9,NTAP,"NetApp, Inc.",226.27000427246094,USD,78.99,Strong,growth,1.0,0
+2026-10-02,10,TER,"Teradyne, Inc.",449.0400085449219,USD,78.63,Strong,growth,1.0,0
