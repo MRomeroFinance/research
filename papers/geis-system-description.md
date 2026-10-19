@@ -3,7 +3,7 @@
 ### A technical note on the design of a quantitative equity screener
 
 Marc Romero, independent researcher  
-Version 1.1, 3 October 2026
+Version 1.2, 19 October 2026
 
 *This is a system description, not a research paper. It covers what GEIS measures, how those measurements combine, and why I made the calls I made. The empirical work, the fidelity controls and the first measurement of predictive content, sits in a separate document, "Fidelity Controls for a Quantitative Equity Screener, and What They Do Not Prove". That one was written against an earlier build of this system and says so at the top.*
 
@@ -56,6 +56,10 @@ A Friday run executed over the weekend reads live, not as of Friday. The distinc
 So the rule is narrow. Inputs are read live when the run date is today, and when the run date is the most recent trading day and today is not one. Everything else is a reconstruction and reads as of its date: once the market reopens on Monday, Friday is the past again. One function decides it, and the scoring pass, the fidelity gate and the factsheet exporter all call that one.
 
 The date on the row is a separate matter from how its inputs were read, and conflating the two is how a Friday snapshot ends up filed under Saturday.
+
+One thing a run executed after the fact cannot do is produce its own market reading. Market health is the only sub-score identical for every company on a date: the run of that date fetches it live and stores it, and a later run reads the most recent stored reading on or before its own date. If no run took place on the date itself, there is none to read, so the snapshot inherits an earlier day's. That is an error of level and not of order — the factor carries 0.10 in every sector, so a wrong reading moves all 778 scores by nearly the same amount and moves none of them past each other — which is why no check on ordering, ranking or reproducibility finds it. It has happened twice: six July dates were scored with the reading of 23 June, and the 16 October snapshot was first scored with Thursday the 15th's, on a Friday when the market had in fact fallen and the regime had turned. From v1.2 the gate refuses a date whose market reading is not dated that date, and refuses a stored market factor that does not reproduce from the reading it used. The missing reading is computed from the index and volatility closes on or before the date, by the same formula the live path uses, which is reproducible in a way a later live capture is not.
+
+Closing a date is also not the same as recording what was closed. A date's raw prices and market reading are frozen once the gate passes it, but the table holding that closure recorded only its current state. Deleting its row, completing the data and closing again therefore left a result indistinguishable from a clean first closure. From v1.2 each closure and each reopening is appended to a log that carries a fingerprint of that date's raw data; reopening is an operation that requires a stated reason instead of a manual deletion; and the gate checks the history rather than the latest state, because comparing the current fingerprint against the last closure cannot detect this at all — the second closure recomputes the fingerprint, so it always agrees. What gives it away is two closures with different fingerprints and no reopening between them.
 
 ---
 
@@ -308,6 +312,8 @@ Sloan, R. G. (1996). Do stock prices fully reflect information in accruals and c
 ---
 
 *Versioned. When the methodology changes materially I publish a new version with a dated changelog, so any ranking can be read against the specification that produced it.*
+
+v1.2, 19 October 2026. Three additions to the fidelity gate, which goes from twelve checks to fifteen. Two of them cover the market-health factor, which is uniform across the universe and therefore invisible to every check that looks at ordering: one requires its reading to be dated the run date rather than carried forward, the other requires the stored factor to reproduce from that reading. The third covers the record of a closed date, which until now stored its current state and not its history, so a closure could be undone and redone over different data without leaving evidence; closures and reopenings are now appended to a log with a fingerprint of the date's raw data, and reopening is an operation with a required reason rather than a deletion. The reasoning for all three is at the end of 2.2. **No figure already published changes.** The 2 October entry does fail the new market-reading check, because it was scored with the reading of 1 October carried forward one day — which its own note states, and which is now a red check rather than a sentence in prose.
 
 v1.1, 3 October 2026. A Friday run executed over the weekend now reads its inputs live instead of as of Friday, which is set out at the end of 2.2. **No figure already published changes**: the 25 September snapshot is a reconstruction of a past date and still reads as of that date, so its ranking is untouched. What changes is any run of the most recent trading day carried out before the market reopens, where the previous rule applied a reporting lag it had no reason to apply. The rule had been written three times in the codebase, once per caller, and the copies had drifted; it now exists once. The suite went from 285 tests to 301, eight of them pinning this rule.
 

@@ -1,0 +1,11 @@
+date,rank,ticker,name,close,currency,investment_score,tier,company_type,factor_coverage,low_coverage
+2026-10-16,1,FTNT,"Fortinet, Inc.",169.1300048828125,USD,80.8,Strong,compounder,1.0,0
+2026-10-16,2,FIX,"Comfort Systems USA, Inc.",1439.0699462890625,USD,77.64,Strong,compounder,1.0,0
+2026-10-16,3,MU,"Micron Technology, Inc.",878.8400268554688,USD,77.58,Strong,compounder,1.0,0
+2026-10-16,4,ALL,The Allstate Corporation,247.8800048828125,USD,76.89,Strong,compounder,0.9706,0
+2026-10-16,5,NVDA,NVIDIA Corporation,214.1300048828125,USD,76.72,Strong,compounder,1.0,0
+2026-10-16,6,EXPE,"Expedia Group, Inc.",288.95001220703125,USD,76.5,Strong,compounder,0.9804,0
+2026-10-16,7,DAVE,Dave Inc.,367.3999938964844,USD,76.15,Strong,compounder,1.0,0
+2026-10-16,8,STX,Seagate Technology Holdings plc,639.010009765625,USD,75.65,Strong,compounder,0.98,0
+2026-10-16,9,TRV,"The Travelers Companies, Inc.",389.5400085449219,USD,75.22,Strong,cyclical,0.9706,0
+2026-10-16,10,PLTR,Palantir Technologies Inc.,186.02999877929688,USD,75.14,Strong,compounder,1.0,0
