@@ -1,6 +1,8 @@
 # The record
 
-One CSV per week. Each holds the top 10 companies by Investment Score at that Friday's US close, committed the same day.
+One CSV per week. Each holds the top 10 companies by Investment Score at that Friday's US close.
+
+The date in the filename is the close the file describes, not the day it was committed. What is fixed is the close. The file goes up once the run and its checks are done, which so far has meant the same weekend or the Monday after; where that gap changed how a snapshot was produced, the note for that week says so.
 
 The rules below went up before the first file did.
 

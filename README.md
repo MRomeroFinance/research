@@ -10,11 +10,13 @@ The screener evaluates companies against a fixed set of criteria that are writte
 
 `geis-system-description.md` covers what the screener measures, how the thirteen sub-scores get combined, what happens when data is missing, and why I made the calls I made. It's the reference document everything else points at, and its changelog is where any change to the method shows up.
 
-`geis-fidelity-controls.md` and its PDF are the working paper. It describes a control that rebuilds every stored number from raw data and compares it against what the system wrote, three defects that control surfaced and how each was found, and a first measurement of predictive content. Section 8 is the part worth reading: it sets out what a measurement like that can and cannot support, and why the answer was to change nothing.
+`geis-fidelity-controls.md` and its PDF are the working paper. It describes a control that rebuilds every stored number from raw data and compares it against what the system wrote, the defects that control surfaced and how each was found, three in the body and two more in the addendum, and a first measurement of predictive content. Section 8 is the part worth reading: it sets out what a measurement like that can and cannot support, and why the answer was to change nothing.
 
 ## track-record/
 
-One CSV per week, committed on the Friday it refers to.
+One CSV per week, for that Friday's US close.
+
+The file is dated by the close it describes, not by the day it goes up. Three of the first four went up over the weekend or on the Monday after, and where that delay changed how a snapshot was produced — a run carried out after the fact reads its inputs differently — the note for that week says so and the specification says why.
 
 Each file has the top 10 by score at that Friday's close, including the reference price, so anyone can check later what the list did rather than taking my word for it. Next to it sits a `universe-*.csv` with every company scored that day, which exists so nobody has to wonder what I left out.
 
@@ -30,7 +32,9 @@ What is not in them: price targets, forecasts, or a view on whether anything is 
 
 ## Version
 
-The screener is at version 1.0, dated 27 September 2026, and everything in `track-record/` was produced under it. The specification and the reasoning behind it are in `papers/geis-system-description.md`; when the method changes materially, a new version goes up with a dated changelog so any past ranking can be read against the specification that produced it.
+The specification is at version 1.2, dated 19 October 2026, and each entry in `track-record/` was produced under the version current at its date. The 25 September entry comes from v1.0. The 2, 9 and 16 October entries come from v1.1, which changed how a run of the most recent trading day reads its inputs when it is carried out before the market reopens. Version 1.2 changed the fidelity controls and not the scoring, so no published figure moves with it.
+
+The specification and the reasoning behind each version are in `papers/geis-system-description.md`; when the method changes materially a new version goes up with a dated changelog, so any past ranking can be read against the specification that produced it.
 
 The working paper on the fidelity controls was written against an earlier build of the system, which carried a fourteenth factor scoring valuation. Its scope note says so at the top and its addendum sets out what changed.
 
