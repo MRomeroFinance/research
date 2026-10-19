@@ -1,0 +1,779 @@
+date,ticker,name,investment_score,tier,company_type,factor_coverage,low_coverage
+2026-10-09,FTNT,"Fortinet, Inc.",82.49,Strong,compounder,1.0,0
+2026-10-09,PLTR,Palantir Technologies Inc.,82.18,Strong,compounder,1.0,0
+2026-10-09,FIX,"Comfort Systems USA, Inc.",81.3,Strong,compounder,1.0,0
+2026-10-09,MU,"Micron Technology, Inc.",81.24,Strong,compounder,1.0,0
+2026-10-09,ANET,"Arista Networks, Inc.",80.33,Strong,compounder,1.0,0
+2026-10-09,NVDA,NVIDIA Corporation,79.53,Strong,compounder,1.0,0
+2026-10-09,STX,Seagate Technology Holdings plc,79.36,Strong,compounder,0.98,0
+2026-10-09,TSM,Taiwan Semiconductor Manufacturing Company Limited,77.54,Strong,compounder,1.0,0
+2026-10-09,QLYS,"Qualys, Inc.",77.32,Strong,cyclical,1.0,0
+2026-10-09,DELL,Dell Technologies Inc.,76.81,Strong,compounder,0.98,0
+2026-10-09,DAVE,Dave Inc.,76.79,Strong,compounder,1.0,0
+2026-10-09,AYA.TO,Aya Gold & Silver Inc.,76.77,Strong,compounder,1.0,0
+2026-10-09,SCCO,Southern Copper Corporation,76.58,Strong,compounder,1.0,0
+2026-10-09,EXPE,"Expedia Group, Inc.",75.81,Strong,compounder,0.9804,0
+2026-10-09,WDC,Western Digital Corporation,75.04,Strong,compounder,1.0,0
+2026-10-09,LRCX,Lam Research Corporation,74.94,Strong,compounder,1.0,0
+2026-10-09,NTAP,"NetApp, Inc.",74.77,Strong,growth,1.0,0
+2026-10-09,TER,"Teradyne, Inc.",74.56,Strong,growth,1.0,0
+2026-10-09,NEM,Newmont Corporation,74.18,Strong,compounder,1.0,0
+2026-10-09,EXPD,"Expeditors International of Washington, Inc.",73.19,Strong,growth,1.0,0
+2026-10-09,GOOGL,Alphabet Inc.,72.41,Strong,growth,1.0,0
+2026-10-09,VRT,Vertiv Holdings Co,71.9,Strong,compounder,1.0,0
+2026-10-09,LLY,Eli Lilly and Company,71.88,Strong,compounder,1.0,0
+2026-10-09,GLBE,Global-E Online Ltd.,71.7,Strong,growth,1.0,0
+2026-10-09,ALL,The Allstate Corporation,71.48,Strong,compounder,0.9706,0
+2026-10-09,CBOE,"Cboe Global Markets, Inc.",71.08,Strong,growth,1.0,0
+2026-10-09,ROST,"Ross Stores, Inc.",71.03,Strong,cyclical,1.0,0
+2026-10-09,GOOG,Alphabet Inc.,70.97,Strong,growth,1.0,0
+2026-10-09,ALAB,"Astera Labs, Inc.",70.19,Strong,growth,1.0,0
+2026-10-09,TDC,Teradata Corporation,70.12,Strong,cyclical,1.0,0
+2026-10-09,DXCM,"DexCom, Inc.",69.95,Moderate,cyclical,1.0,0
+2026-10-09,STRL,"Sterling Infrastructure, Inc.",69.95,Moderate,compounder,1.0,0
+2026-10-09,AMD,"Advanced Micro Devices, Inc.",69.89,Moderate,growth,1.0,0
+2026-10-09,CLS,Celestica Inc.,69.89,Moderate,compounder,1.0,0
+2026-10-09,V,Visa Inc.,69.86,Moderate,compounder,1.0,0
+2026-10-09,RAMP,"LiveRamp Holdings, Inc.",69.53,Moderate,cyclical,1.0,0
+2026-10-09,QRVO,"Qorvo, Inc.",69.52,Moderate,cyclical,1.0,0
+2026-10-09,OKTA,"Okta, Inc.",69.47,Moderate,cyclical,1.0,0
+2026-10-09,GEV,GE Vernova Inc.,69.46,Moderate,growth,1.0,0
+2026-10-09,MA,Mastercard Incorporated,69.26,Moderate,compounder,1.0,0
+2026-10-09,AAPL,Apple Inc.,69.24,Moderate,cyclical,1.0,0
+2026-10-09,MGTX,MeiraGTx Holdings plc,69.12,Moderate,compounder,1.0,0
+2026-10-09,RELY,"Remitly Global, Inc.",68.95,Moderate,growth,1.0,0
+2026-10-09,TRV,"The Travelers Companies, Inc.",68.87,Moderate,cyclical,0.9706,0
+2026-10-09,CAH,"Cardinal Health, Inc.",68.63,Moderate,compounder,0.9802,0
+2026-10-09,AMAT,"Applied Materials, Inc.",68.59,Moderate,growth,1.0,0
+2026-10-09,APPF,"AppFolio, Inc.",68.55,Moderate,compounder,1.0,0
+2026-10-09,NU,Nu Holdings Ltd.,68.53,Moderate,compounder,0.9706,0
+2026-10-09,RDDT,"Reddit, Inc.",68.46,Moderate,compounder,1.0,0
+2026-10-09,CLOV,"Clover Health Investments, Corp.",68.45,Moderate,growth,1.0,0
+2026-10-09,VRTX,Vertex Pharmaceuticals Incorporated,68.44,Moderate,cyclical,1.0,0
+2026-10-09,ADI,"Analog Devices, Inc.",68.33,Moderate,growth,1.0,0
+2026-10-09,EME,"EMCOR Group, Inc.",68.25,Moderate,compounder,1.0,0
+2026-10-09,ASML,ASML Holding N.V.,68.0,Moderate,compounder,1.0,0
+2026-10-09,AFRM,"Affirm Holdings, Inc.",68.0,Moderate,growth,1.0,0
+2026-10-09,MANH,"Manhattan Associates, Inc.",67.97,Moderate,compounder,1.0,0
+2026-10-09,CRWD,"CrowdStrike Holdings, Inc.",67.82,Moderate,growth,1.0,0
+2026-10-09,CIEN,Ciena Corporation,67.82,Moderate,growth,1.0,0
+2026-10-09,FFIV,"F5, Inc.",67.6,Moderate,cyclical,1.0,0
+2026-10-09,AVGO,Broadcom Inc.,67.47,Moderate,growth,1.0,0
+2026-10-09,CF,"CF Industries Holdings, Inc.",67.4,Moderate,turnaround,1.0,0
+2026-10-09,BHP,BHP Group Limited,67.04,Moderate,cyclical,0.8218,0
+2026-10-09,SEIC,SEI Investments Company,66.99,Moderate,compounder,1.0,0
+2026-10-09,KLAC,KLA Corporation,66.96,Moderate,value,1.0,0
+2026-10-09,MGNI,"Magnite, Inc.",66.92,Moderate,cyclical,1.0,0
+2026-10-09,TWLO,Twilio Inc.,66.84,Moderate,growth,1.0,0
+2026-10-09,IESC,"IES Holdings, Inc.",66.79,Moderate,compounder,1.0,0
+2026-10-09,MSFT,Microsoft Corporation,66.76,Moderate,compounder,1.0,0
+2026-10-09,CWAN,"Clearwater Analytics Holdings, Inc.",66.69,Moderate,cyclical,0.71,0
+2026-10-09,DDOG,"Datadog, Inc.",66.46,Moderate,growth,1.0,0
+2026-10-09,LITE,Lumentum Holdings Inc.,66.37,Moderate,cyclical,0.93,0
+2026-10-09,BMY,Bristol-Myers Squibb Company,66.32,Moderate,cyclical,1.0,0
+2026-10-09,VRSN,"VeriSign, Inc.",66.3,Moderate,cyclical,0.98,0
+2026-10-09,SMTC,Semtech Corporation,65.83,Moderate,growth,1.0,0
+2026-10-09,ARM,Arm Holdings plc,65.57,Moderate,growth,1.0,0
+2026-10-09,MCO,Moody's Corporation,65.57,Moderate,compounder,1.0,0
+2026-10-09,MO,"Altria Group, Inc.",65.48,Moderate,compounder,0.9802,0
+2026-10-09,KEYS,"Keysight Technologies, Inc.",65.45,Moderate,growth,1.0,0
+2026-10-09,BE,Bloom Energy Corporation,65.36,Moderate,growth,1.0,0
+2026-10-09,GILD,"Gilead Sciences, Inc.",65.35,Moderate,cyclical,0.9307,0
+2026-10-09,SIMO,Silicon Motion Technology Corporation,64.74,Moderate,growth,1.0,0
+2026-10-09,PAYC,"Paycom Software, Inc.",64.71,Moderate,cyclical,1.0,0
+2026-10-09,NTRA,"Natera, Inc.",64.51,Moderate,growth,1.0,0
+2026-10-09,BKNG,Booking Holdings Inc.,64.28,Moderate,compounder,0.951,0
+2026-10-09,SHOP,Shopify Inc.,64.19,Moderate,growth,1.0,0
+2026-10-09,MTCH,"Match Group, Inc.",64.16,Moderate,cyclical,0.98,0
+2026-10-09,LOGI,Logitech International S.A.,64.1,Moderate,cyclical,1.0,0
+2026-10-09,TEAM,Atlassian Corporation,63.98,Moderate,growth,1.0,0
+2026-10-09,ZM,"Zoom Communications, Inc.",63.87,Moderate,cyclical,1.0,0
+2026-10-09,NVAX,"Novavax, Inc.",63.87,Moderate,cyclical,0.9109,0
+2026-10-09,HPE,Hewlett Packard Enterprise Company,63.69,Moderate,growth,1.0,0
+2026-10-09,VEEV,Veeva Systems Inc.,63.68,Moderate,cyclical,1.0,0
+2026-10-09,ADSK,"Autodesk, Inc.",63.64,Moderate,cyclical,1.0,0
+2026-10-09,VLO,Valero Energy Corporation,63.56,Moderate,growth,1.0,0
+2026-10-09,BOX,"Box, Inc.",63.54,Moderate,cyclical,1.0,0
+2026-10-09,PRAX,"Praxis Precision Medicines, Inc.",63.49,Moderate,cyclical,0.8416,0
+2026-10-09,MRVL,"Marvell Technology, Inc.",63.46,Moderate,growth,1.0,0
+2026-10-09,DOCU,"DocuSign, Inc.",63.25,Moderate,cyclical,1.0,0
+2026-10-09,CS.PA,AXA SA,63.24,Moderate,cyclical,0.7059,1
+2026-10-09,PWR,"Quanta Services, Inc.",63.22,Moderate,growth,1.0,0
+2026-10-09,SBAC,SBA Communications Corporation,63.21,Moderate,cyclical,0.9808,0
+2026-10-09,BK,Bank of New York Mellon Corp,63.13,Moderate,cyclical,0.8431,0
+2026-10-09,MPWR,"Monolithic Power Systems, Inc.",63.06,Moderate,growth,1.0,0
+2026-10-09,AEIS,"Advanced Energy Industries, Inc.",63.05,Moderate,growth,1.0,0
+2026-10-09,TOST,"Toast, Inc.",63.04,Moderate,compounder,1.0,0
+2026-10-09,PCTY,Paylocity Holding Corporation,63.0,Moderate,cyclical,1.0,0
+2026-10-09,GWW,"W.W. Grainger, Inc.",62.89,Moderate,cyclical,1.0,0
+2026-10-09,FAST,Fastenal Company,62.84,Moderate,cyclical,1.0,0
+2026-10-09,APA,APA Corporation,62.83,Moderate,cyclical,1.0,0
+2026-10-09,FRSH,Freshworks Inc.,62.58,Moderate,turnaround,1.0,0
+2026-10-09,APP,AppLovin Corporation,62.41,Moderate,compounder,1.0,0
+2026-10-09,PGR,The Progressive Corporation,62.41,Moderate,compounder,0.9706,0
+2026-10-09,SPOT,Spotify Technology S.A.,62.35,Moderate,compounder,1.0,0
+2026-10-09,WBD,"Warner Bros. Discovery, Inc.",62.25,Moderate,cyclical,1.0,0
+2026-10-09,W,Wayfair Inc.,62.21,Moderate,cyclical,0.9118,0
+2026-10-09,AMZN,"Amazon.com, Inc.",62.18,Moderate,cyclical,1.0,0
+2026-10-09,AMT,American Tower Corporation,62.11,Moderate,cyclical,1.0,0
+2026-10-09,JNJ,Johnson & Johnson,62.08,Moderate,cyclical,1.0,0
+2026-10-09,CNTA,Centessa Pharmaceuticals plc,61.96,Moderate,cyclical,0.6733,1
+2026-10-09,PRU,"Prudential Financial, Inc.",61.88,Moderate,cyclical,0.9706,0
+2026-10-09,TOELY,Tokyo Electron Limited,61.84,Moderate,cyclical,0.73,1
+2026-10-09,HIG,"The Hartford Insurance Group, Inc.",61.58,Moderate,cyclical,0.9706,0
+2026-10-09,FIVE,"Five Below, Inc.",61.58,Moderate,growth,1.0,0
+2026-10-09,TXN,Texas Instruments Incorporated,61.46,Moderate,growth,1.0,0
+2026-10-09,TT,Trane Technologies plc,61.46,Moderate,compounder,1.0,0
+2026-10-09,DLTR,"Dollar Tree, Inc.",61.42,Moderate,cyclical,1.0,0
+2026-10-09,IDXX,"IDEXX Laboratories, Inc.",61.39,Moderate,compounder,1.0,0
+2026-10-09,ILMN,"Illumina, Inc.",61.09,Moderate,cyclical,1.0,0
+2026-10-09,HUM,Humana Inc.,61.0,Moderate,growth,0.9505,0
+2026-10-09,GTLB,GitLab Inc.,61.0,Moderate,cyclical,0.93,0
+2026-10-09,CNC,Centene Corporation,60.92,Moderate,turnaround,1.0,0
+2026-10-09,ABNB,"Airbnb, Inc.",60.91,Moderate,cyclical,1.0,0
+2026-10-09,RBRK,RBRK,60.89,Moderate,growth,0.95,0
+2026-10-09,CL,Colgate-Palmolive Company,60.86,Moderate,compounder,0.9802,0
+2026-10-09,VIAV,Viavi Solutions Inc.,60.77,Moderate,growth,1.0,0
+2026-10-09,PH,Parker-Hannifin Corporation,60.74,Moderate,cyclical,1.0,0
+2026-10-09,YUM,"Yum! Brands, Inc.",60.68,Moderate,turnaround,0.9804,0
+2026-10-09,MTD,Mettler-Toledo International Inc.,60.59,Moderate,cyclical,0.9802,0
+2026-10-09,EXTR,"Extreme Networks, Inc.",60.53,Moderate,turnaround,1.0,0
+2026-10-09,CTAS,Cintas Corporation,60.47,Moderate,compounder,1.0,0
+2026-10-09,CSCO,"Cisco Systems, Inc.",60.43,Moderate,cyclical,1.0,0
+2026-10-09,MDB,"MongoDB, Inc.",60.28,Moderate,growth,1.0,0
+2026-10-09,FLYW,Flywire Corporation,60.21,Moderate,growth,1.0,0
+2026-10-09,CORT,Corcept Therapeutics Incorporated,60.19,Moderate,cyclical,1.0,0
+2026-10-09,MPC,Marathon Petroleum Corporation,60.14,Moderate,growth,1.0,0
+2026-10-09,ADBE,Adobe Inc.,59.89,Moderate,compounder,1.0,0
+2026-10-09,PM,Philip Morris International Inc.,59.87,Moderate,cyclical,0.9802,0
+2026-10-09,ALNY,"Alnylam Pharmaceuticals, Inc.",59.86,Moderate,compounder,1.0,0
+2026-10-09,ADP,"Automatic Data Processing, Inc.",59.84,Moderate,cyclical,1.0,0
+2026-10-09,MRNA,"Moderna, Inc.",59.82,Moderate,cyclical,1.0,0
+2026-10-09,ABBV,AbbVie Inc.,59.81,Moderate,turnaround,0.9802,0
+2026-10-09,EOG,"EOG Resources, Inc.",59.72,Moderate,turnaround,1.0,0
+2026-10-09,MNST,Monster Beverage Corporation,59.7,Moderate,compounder,1.0,0
+2026-10-09,FSLY,"Fastly, Inc.",59.7,Moderate,growth,1.0,0
+2026-10-09,ZIM,ZIM Integrated Shipping Services Ltd.,59.7,Moderate,cyclical,1.0,0
+2026-10-09,TTMI,"TTM Technologies, Inc.",59.62,Moderate,growth,1.0,0
+2026-10-09,CGNX,Cognex Corporation,59.6,Moderate,turnaround,1.0,0
+2026-10-09,FIVN,"Five9, Inc.",59.54,Moderate,turnaround,1.0,0
+2026-10-09,FROG,JFrog Ltd.,59.34,Moderate,growth,1.0,0
+2026-10-09,GE,GE Aerospace,59.18,Moderate,compounder,1.0,0
+2026-10-09,APH,Amphenol Corporation,59.06,Moderate,cyclical,1.0,0
+2026-10-09,MMM,3M Company,58.99,Moderate,compounder,1.0,0
+2026-10-09,IRDM,Iridium Communications Inc.,58.94,Moderate,cyclical,1.0,0
+2026-10-09,SWK,"Stanley Black & Decker, Inc.",58.88,Moderate,cyclical,1.0,0
+2026-10-09,KO,The Coca-Cola Company,58.69,Moderate,cyclical,1.0,0
+2026-10-09,TROW,"T. Rowe Price Group, Inc.",58.65,Moderate,cyclical,1.0,0
+2026-10-09,PTC,PTC Inc.,58.64,Moderate,cyclical,1.0,0
+2026-10-09,AMPL,"Amplitude, Inc.",58.55,Moderate,cyclical,1.0,0
+2026-10-09,APPN,Appian Corporation,58.47,Moderate,cyclical,0.91,0
+2026-10-09,AME,"AMETEK, Inc.",58.41,Moderate,cyclical,1.0,0
+2026-10-09,MKSI,MKS Inc.,58.41,Moderate,growth,1.0,0
+2026-10-09,TGTX,"TG Therapeutics, Inc.",58.4,Moderate,cyclical,1.0,0
+2026-10-09,CDNS,"Cadence Design Systems, Inc.",58.39,Moderate,growth,1.0,0
+2026-10-09,SLAB,Silicon Laboratories Inc.,58.38,Moderate,cyclical,1.0,0
+2026-10-09,GRMN,Garmin Ltd.,58.35,Moderate,cyclical,1.0,0
+2026-10-09,CCI,Crown Castle Inc.,58.3,Moderate,cyclical,0.9808,0
+2026-10-09,SYNA,Synaptics Incorporated,58.28,Moderate,cyclical,0.93,0
+2026-10-09,AMGN,Amgen Inc.,58.23,Moderate,turnaround,1.0,0
+2026-10-09,LYV,"Live Nation Entertainment, Inc.",58.22,Moderate,cyclical,1.0,0
+2026-10-09,PANW,"Palo Alto Networks, Inc.",58.19,Moderate,cyclical,0.93,0
+2026-10-09,RVMD,"Revolution Medicines, Inc.",58.08,Moderate,cyclical,0.7723,0
+2026-10-09,META,"Meta Platforms, Inc.",58.07,Moderate,cyclical,1.0,0
+2026-10-09,MSCI,MSCI Inc.,58.07,Moderate,cyclical,0.9216,0
+2026-10-09,CRUS,"Cirrus Logic, Inc.",58.06,Moderate,value,1.0,0
+2026-10-09,U,Unity Software Inc.,57.94,Moderate,growth,1.0,0
+2026-10-09,TRGP,Targa Resources Corp.,57.91,Moderate,cyclical,1.0,0
+2026-10-09,BELFB,Bel Fuse Inc.,57.86,Moderate,cyclical,1.0,0
+2026-10-09,RBC,RBC Bearings Incorporated,57.69,Moderate,cyclical,1.0,0
+2026-10-09,STT,State Street Corporation,57.44,Moderate,cyclical,0.9706,0
+2026-10-09,SANM,Sanmina Corporation,57.42,Moderate,growth,1.0,0
+2026-10-09,TENB,"Tenable Holdings, Inc.",57.42,Moderate,turnaround,1.0,0
+2026-10-09,EBAY,eBay Inc.,57.41,Moderate,turnaround,1.0,0
+2026-10-09,PRAA,"PRA Group, Inc.",57.31,Moderate,growth,1.0,0
+2026-10-09,SNPS,"Synopsys, Inc.",57.15,Moderate,growth,1.0,0
+2026-10-09,COP,ConocoPhillips,57.13,Moderate,growth,1.0,0
+2026-10-09,SITM,SiTime Corporation,56.89,Moderate,growth,1.0,0
+2026-10-09,ZBRA,Zebra Technologies Corporation,56.8,Moderate,growth,1.0,0
+2026-10-09,LC,LendingClub Corporation,56.76,Moderate,cyclical,0.8431,0
+2026-10-09,WELL,Welltower Inc.,56.72,Moderate,cyclical,1.0,0
+2026-10-09,ESTC,Elastic N.V.,56.7,Moderate,cyclical,1.0,0
+2026-10-09,CVX,Chevron Corporation,56.6,Moderate,growth,1.0,0
+2026-10-09,KYMR,"Kymera Therapeutics, Inc.",56.51,Moderate,growth,0.9505,0
+2026-10-09,PSTG,Everpure Inc,56.5,Moderate,growth,0.79,0
+2026-10-09,FORM,"FormFactor, Inc.",56.46,Moderate,turnaround,1.0,0
+2026-10-09,IOT,Samsara Inc.,56.37,Moderate,growth,1.0,0
+2026-10-09,NXE,NexGen Energy Ltd.,56.33,Moderate,turnaround,0.8235,0
+2026-10-09,EA,Electronic Arts Inc.,56.27,Moderate,turnaround,0.87,0
+2026-10-09,TFC,Truist Financial Corporation,56.24,Moderate,cyclical,0.9706,0
+2026-10-09,AA,Alcoa Corporation,56.2,Moderate,growth,1.0,0
+2026-10-09,COHR,Coherent Corp.,56.17,Moderate,growth,1.0,0
+2026-10-09,ISRG,"Intuitive Surgical, Inc.",56.15,Moderate,cyclical,0.9505,0
+2026-10-09,MTSI,"MACOM Technology Solutions Holdings, Inc.",56.15,Moderate,growth,1.0,0
+2026-10-09,MS,Morgan Stanley,56.04,Moderate,growth,0.9706,0
+2026-10-09,JCI,Johnson Controls International plc,56.02,Moderate,cyclical,1.0,0
+2026-10-09,OXY,Occidental Petroleum Corporation,56.0,Moderate,growth,1.0,0
+2026-10-09,GHM,Graham Corporation,56.0,Moderate,cyclical,1.0,0
+2026-10-09,TTE,TotalEnergies SE,55.99,Moderate,growth,1.0,0
+2026-10-09,CRM,"Salesforce, Inc.",55.97,Moderate,cyclical,1.0,0
+2026-10-09,PSX,Phillips 66,55.9,Moderate,growth,1.0,0
+2026-10-09,COST,Costco Wholesale Corporation,55.87,Moderate,cyclical,1.0,0
+2026-10-09,CVNA,Carvana Co.,55.8,Moderate,growth,1.0,0
+2026-10-09,DVN,Devon Energy Corporation,55.75,Moderate,growth,1.0,0
+2026-10-09,TECK,Teck Resources Limited,55.73,Moderate,growth,1.0,0
+2026-10-09,ACMR,"ACM Research, Inc.",55.67,Moderate,growth,1.0,0
+2026-10-09,NFLX,"Netflix, Inc.",55.55,Moderate,compounder,1.0,0
+2026-10-09,CAT,Caterpillar Inc.,55.45,Moderate,cyclical,0.93,0
+2026-10-09,FOXA,Fox Corporation,55.45,Moderate,cyclical,0.97,0
+2026-10-09,NET,"Cloudflare, Inc.",55.41,Moderate,cyclical,0.93,0
+2026-10-09,RMBS,Rambus Inc.,55.41,Moderate,value,1.0,0
+2026-10-09,CPAY,"Corpay, Inc.",55.38,Moderate,cyclical,1.0,0
+2026-10-09,JPM,JPMorgan Chase & Co.,55.22,Moderate,cyclical,0.9706,0
+2026-10-09,ROK,"Rockwell Automation, Inc.",55.18,Moderate,cyclical,1.0,0
+2026-10-09,VICR,Vicor Corporation,55.14,Moderate,cyclical,1.0,0
+2026-10-09,UBER,"Uber Technologies, Inc.",55.09,Moderate,cyclical,1.0,0
+2026-10-09,S,"SentinelOne, Inc.",55.09,Moderate,cyclical,1.0,0
+2026-10-09,XOM,ExxonMobil Holdings Corporation,55.02,Moderate,growth,1.0,0
+2026-10-09,ODFL,"Old Dominion Freight Line, Inc.",54.99,Weak,cyclical,1.0,0
+2026-10-09,SE,Sea Limited,54.95,Weak,value,0.9314,0
+2026-10-09,REGN,"Regeneron Pharmaceuticals, Inc.",54.92,Weak,cyclical,1.0,0
+2026-10-09,NUE,Nucor Corporation,54.92,Weak,growth,1.0,0
+2026-10-09,ONTO,Onto Innovation Inc.,54.9,Weak,growth,1.0,0
+2026-10-09,TJX,"The TJX Companies, Inc.",54.87,Weak,cyclical,1.0,0
+2026-10-09,PAYX,"Paychex, Inc.",54.87,Weak,cyclical,1.0,0
+2026-10-09,SDGR,"Schrödinger, Inc.",54.82,Weak,turnaround,1.0,0
+2026-10-09,WFC,Wells Fargo & Company,54.65,Weak,cyclical,0.9706,0
+2026-10-09,AMWL,American Well Corporation,54.6,Weak,cyclical,1.0,0
+2026-10-09,SNOW,Snowflake Inc.,54.48,Weak,growth,1.0,0
+2026-10-09,GH,"Guardant Health, Inc.",54.48,Weak,cyclical,0.9802,0
+2026-10-09,HEI,HEICO Corporation,54.43,Weak,growth,1.0,0
+2026-10-09,JBL,Jabil Inc.,54.36,Weak,cyclical,1.0,0
+2026-10-09,BKR,Baker Hughes Company,54.34,Weak,cyclical,1.0,0
+2026-10-09,FANG,"Diamondback Energy, Inc.",54.3,Weak,growth,1.0,0
+2026-10-09,RDWR,Radware Ltd.,54.27,Weak,cyclical,1.0,0
+2026-10-09,LSCC,Lattice Semiconductor Corporation,54.19,Weak,growth,1.0,0
+2026-10-09,FDS,FactSet Research Systems Inc.,54.15,Weak,cyclical,1.0,0
+2026-10-09,RMD,ResMed Inc.,54.11,Weak,cyclical,1.0,0
+2026-10-09,C,Citigroup Inc.,54.03,Weak,cyclical,0.9706,0
+2026-10-09,CB,Chubb Limited,54.02,Weak,cyclical,0.9706,0
+2026-10-09,KEY,KeyCorp,53.92,Weak,cyclical,0.9706,0
+2026-10-09,CME,CME Group Inc.,53.82,Weak,cyclical,1.0,0
+2026-10-09,FCX,Freeport-McMoRan Inc.,53.77,Weak,cyclical,1.0,0
+2026-10-09,FITB,Fifth Third Bancorp,53.77,Weak,cyclical,0.9706,0
+2026-10-09,USB,U.S. Bancorp,53.74,Weak,cyclical,0.9706,0
+2026-10-09,CHD,"Church & Dwight Co., Inc.",53.69,Weak,cyclical,1.0,0
+2026-10-09,MRK,"Merck & Co., Inc.",53.63,Weak,cyclical,0.9307,0
+2026-10-09,KDP,Keurig Dr Pepper Inc.,53.63,Weak,cyclical,1.0,0
+2026-10-09,EXPO,"Exponent, Inc.",53.54,Weak,cyclical,0.97,0
+2026-10-09,INVA,"Innoviva, Inc.",53.51,Weak,cyclical,0.9307,0
+2026-10-09,WDAY,"Workday, Inc.",53.48,Weak,turnaround,1.0,0
+2026-10-09,ENTG,"Entegris, Inc.",53.47,Weak,cyclical,1.0,0
+2026-10-09,TGT,Target Corporation,53.38,Weak,turnaround,1.0,0
+2026-10-09,NDSN,Nordson Corporation,53.35,Weak,cyclical,1.0,0
+2026-10-09,DLR,"Digital Realty Trust, Inc.",53.32,Weak,turnaround,1.0,0
+2026-10-09,SHEL,Shell plc,53.27,Weak,growth,1.0,0
+2026-10-09,OMCL,"Omnicell, Inc.",53.25,Weak,cyclical,1.0,0
+2026-10-09,DSGX,The Descartes Systems Group Inc.,53.16,Weak,cyclical,1.0,0
+2026-10-09,WEAV,"Weave Communications, Inc.",53.16,Weak,cyclical,1.0,0
+2026-10-09,MCHP,Microchip Technology Incorporated,53.07,Weak,growth,1.0,0
+2026-10-09,FOX,Fox Corporation,53.04,Weak,cyclical,0.97,0
+2026-10-09,MCK,McKesson Corporation,52.91,Weak,cyclical,0.9802,0
+2026-10-09,BP,BP p.l.c.,52.9,Weak,growth,1.0,0
+2026-10-09,PAYO,Payoneer Global Inc.,52.89,Weak,cyclical,0.93,0
+2026-10-09,SIRI,Sirius XM Holdings Inc.,52.86,Weak,cyclical,1.0,0
+2026-10-09,4323.SR,Sumou Real Estate Company,52.8,Weak,value,1.0,0
+2026-10-09,MTB,M&T Bank Corporation,52.76,Weak,cyclical,0.9706,0
+2026-10-09,SPG,"Simon Property Group, Inc.",52.71,Weak,cyclical,0.9808,0
+2026-10-09,EQIX,"Equinix, Inc.",52.68,Weak,cyclical,1.0,0
+2026-10-09,DOCN,"DigitalOcean Holdings, Inc.",52.65,Weak,cyclical,1.0,0
+2026-10-09,MAR,"Marriott International, Inc.",52.59,Weak,cyclical,0.9804,0
+2026-10-09,SONO,"Sonos, Inc.",52.53,Weak,turnaround,1.0,0
+2026-10-09,ETSY,"Etsy, Inc.",52.51,Weak,cyclical,0.9118,0
+2026-10-09,GS,"The Goldman Sachs Group, Inc.",52.46,Weak,cyclical,0.9706,0
+2026-10-09,STLD,"Steel Dynamics, Inc.",52.38,Weak,growth,1.0,0
+2026-10-09,WAT,Waters Corporation,52.27,Weak,cyclical,0.9307,0
+2026-10-09,UMC,United Microelectronics Corporation,52.14,Weak,turnaround,1.0,0
+2026-10-09,PEGA,Pegasystems Inc.,52.11,Weak,compounder,1.0,0
+2026-10-09,ASX,"ASE Technology Holding Co., Ltd.",52.04,Weak,growth,1.0,0
+2026-10-09,RY,Royal Bank of Canada,52.02,Weak,cyclical,0.8529,0
+2026-10-09,HCC,"Warrior Met Coal, Inc.",52.02,Weak,growth,1.0,0
+2026-10-09,ITW,Illinois Tool Works Inc.,52.01,Weak,cyclical,1.0,0
+2026-10-09,YUMC,"Yum China Holdings, Inc.",52.0,Weak,cyclical,1.0,0
+2026-10-09,DRI,"Darden Restaurants, Inc.",51.99,Weak,cyclical,1.0,0
+2026-10-09,SJM,The J. M. Smucker Company,51.96,Weak,turnaround,1.0,0
+2026-10-09,RIO,Rio Tinto Group,51.95,Weak,cyclical,0.8218,0
+2026-10-09,A,"Agilent Technologies, Inc.",51.93,Weak,cyclical,1.0,0
+2026-10-09,CRVS,"Corvus Pharmaceuticals, Inc.",51.85,Weak,value,0.8416,0
+2026-10-09,NGG,National Grid plc,51.79,Weak,cyclical,0.7981,0
+2026-10-09,FLEX,Flex Ltd.,51.74,Weak,turnaround,1.0,0
+2026-10-09,RTX,RTX Corporation,51.73,Weak,cyclical,1.0,0
+2026-10-09,AAOI,"Applied Optoelectronics, Inc.",51.72,Weak,value,1.0,0
+2026-10-09,MELI,"MercadoLibre, Inc.",51.68,Weak,cyclical,1.0,0
+2026-10-09,SNA,Snap-on Incorporated,51.66,Weak,cyclical,1.0,0
+2026-10-09,PUBM,"PubMatic, Inc.",51.59,Weak,cyclical,1.0,0
+2026-10-09,INVH,Invitation Homes Inc.,51.55,Weak,turnaround,1.0,0
+2026-10-09,HCLTECH.NS,HCL Technologies Limited,51.49,Weak,cyclical,0.93,0
+2026-10-09,T,AT&T Inc.,51.45,Weak,cyclical,1.0,0
+2026-10-09,ICHR,"Ichor Holdings, Ltd.",51.44,Weak,growth,1.0,0
+2026-10-09,PLXS,Plexus Corp.,51.43,Weak,cyclical,1.0,0
+2026-10-09,PNC,"The PNC Financial Services Group, Inc.",51.37,Weak,cyclical,0.9706,0
+2026-10-09,ALRM,"Alarm.com Holdings, Inc.",51.36,Weak,cyclical,1.0,0
+2026-10-09,ETN,Eaton Corporation plc,51.34,Weak,cyclical,1.0,0
+2026-10-09,JBHT,"J.B. Hunt Transport Services, Inc.",51.3,Weak,cyclical,1.0,0
+2026-10-09,XYZ,"Block, Inc.",51.29,Weak,cyclical,1.0,0
+2026-10-09,AXP,American Express Company,51.22,Weak,cyclical,0.9706,0
+2026-10-09,RS,"Reliance, Inc.",51.16,Weak,growth,1.0,0
+2026-10-09,SAIC,Science Applications International Corporation,51.14,Weak,cyclical,1.0,0
+2026-10-09,HPQ,HP Inc.,51.13,Weak,cyclical,0.98,0
+2026-10-09,NWSA,News Corporation,51.13,Weak,cyclical,0.97,0
+2026-10-09,ICE,"Intercontinental Exchange, Inc.",51.11,Weak,cyclical,1.0,0
+2026-10-09,UNP,Union Pacific Corporation,51.03,Weak,cyclical,1.0,0
+2026-10-09,TDG,TransDigm Group Incorporated,51.03,Weak,cyclical,0.98,0
+2026-10-09,MMCO.VI,"Marsh & McLennan Companies, Inc.",51.01,Weak,cyclical,0.9118,0
+2026-10-09,UDR,"UDR, Inc.",50.99,Weak,turnaround,1.0,0
+2026-10-09,GVA,Granite Construction Incorporated,50.93,Weak,cyclical,0.93,0
+2026-10-09,IFF,International Flavors & Fragrances Inc.,50.88,Weak,cyclical,1.0,0
+2026-10-09,BBY,"Best Buy Co., Inc.",50.83,Weak,turnaround,1.0,0
+2026-10-09,UCTT,"Ultra Clean Holdings, Inc.",50.75,Weak,growth,1.0,0
+2026-10-09,TPR,"Tapestry, Inc.",50.68,Weak,turnaround,1.0,0
+2026-10-09,HLT,Hilton Worldwide Holdings Inc.,50.64,Weak,cyclical,0.9804,0
+2026-10-09,EW,Edwards Lifesciences Corporation,50.61,Weak,cyclical,1.0,0
+2026-10-09,AES,The AES Corporation,50.61,Weak,turnaround,1.0,0
+2026-10-09,LUNR,"Intuitive Machines, Inc.",50.6,Weak,value,0.83,1
+2026-10-09,CMG,"Chipotle Mexican Grill, Inc.",50.48,Weak,cyclical,1.0,0
+2026-10-09,AR,Antero Resources Corporation,50.48,Weak,turnaround,1.0,0
+2026-10-09,ORLY,"O'Reilly Automotive, Inc.",50.47,Weak,cyclical,0.9804,0
+2026-10-09,DOCS,"Doximity, Inc.",50.4,Weak,value,1.0,0
+2026-10-09,EMR,Emerson Electric Co.,50.35,Weak,cyclical,1.0,0
+2026-10-09,NOVT,Novanta Inc.,50.21,Weak,turnaround,1.0,0
+2026-10-09,DASH,"DoorDash, Inc.",50.17,Weak,cyclical,1.0,0
+2026-10-09,PCOR,"Procore Technologies, Inc.",50.07,Weak,turnaround,1.0,0
+2026-10-09,DOMO,DOMO,49.99,Weak,cyclical,0.83,1
+2026-10-09,ALGM,"Allegro MicroSystems, Inc.",49.94,Weak,growth,1.0,0
+2026-10-09,RGEN,Repligen Corporation,49.93,Weak,cyclical,1.0,0
+2026-10-09,IEX,IDEX Corporation,49.91,Weak,cyclical,1.0,0
+2026-10-09,BLK,"BlackRock, Inc.",49.9,Weak,cyclical,1.0,0
+2026-10-09,KIM,Kimco Realty Corporation,49.88,Weak,cyclical,1.0,0
+2026-10-09,HOOD,"Robinhood Markets, Inc.",49.86,Weak,growth,1.0,0
+2026-10-09,CHRW,"C.H. Robinson Worldwide, Inc.",49.85,Weak,cyclical,1.0,0
+2026-10-09,LMT,Lockheed Martin Corporation,49.82,Weak,turnaround,1.0,0
+2026-10-09,NTES,"NetEase, Inc.",49.78,Weak,cyclical,1.0,0
+2026-10-09,SYF,Synchrony Financial,49.77,Weak,cyclical,0.9706,0
+2026-10-09,ACN,Accenture plc,49.56,Weak,cyclical,1.0,0
+2026-10-09,PINS,"Pinterest, Inc.",49.54,Weak,value,0.93,0
+2026-10-09,SMCI,"Super Micro Computer, Inc.",49.37,Weak,growth,1.0,0
+2026-10-09,VST,Vistra Corp.,49.2,Weak,cyclical,1.0,0
+2026-10-09,BMO,Bank of Montreal,49.15,Weak,cyclical,0.9706,0
+2026-10-09,DV,"DoubleVerify Holdings, Inc.",49.14,Weak,turnaround,1.0,0
+2026-10-09,FDX,FedEx Corporation,49.1,Weak,cyclical,1.0,0
+2026-10-09,SHW,The Sherwin-Williams Company,49.01,Weak,cyclical,1.0,0
+2026-10-09,SAP,SAP SE,49.0,Weak,cyclical,1.0,0
+2026-10-09,HMC,"Honda Motor Co., Ltd.",48.95,Weak,turnaround,1.0,0
+2026-10-09,SAIL,"SailPoint, Inc.",48.95,Weak,cyclical,0.93,0
+2026-10-09,DGX,Quest Diagnostics Incorporated,48.91,Weak,cyclical,1.0,0
+2026-10-09,OUST,"Ouster, Inc.",48.87,Weak,growth,1.0,0
+2026-10-09,ELV,"Elevance Health, Inc.",48.86,Weak,cyclical,0.9505,0
+2026-10-09,BAC,Bank of America Corporation,48.76,Weak,cyclical,0.9706,0
+2026-10-09,SGSOY,SGS SA,48.76,Weak,cyclical,0.78,0
+2026-10-09,PYPL,"PayPal Holdings, Inc.",48.72,Weak,cyclical,1.0,0
+2026-10-09,IMTX,Immatics N.V.,48.71,Weak,value,0.8911,0
+2026-10-09,MTZ,"MasTec, Inc.",48.69,Weak,growth,1.0,0
+2026-10-09,PD,"PagerDuty, Inc.",48.58,Weak,cyclical,1.0,0
+2026-10-09,AFL,Aflac Incorporated,48.56,Weak,cyclical,0.9706,0
+2026-10-09,ERIC,Telefonaktiebolaget LM Ericsson (publ),48.55,Weak,cyclical,1.0,0
+2026-10-09,VTRS,Viatris Inc.,48.53,Weak,cyclical,0.9307,0
+2026-10-09,COHU,"Cohu, Inc.",48.52,Weak,growth,1.0,0
+2026-10-09,NOVN.SW,Novartis AG,48.49,Weak,cyclical,1.0,0
+2026-10-09,SLB,SLB N.V.,48.44,Weak,cyclical,1.0,0
+2026-10-09,IQV,IQVIA Holdings Inc.,48.43,Weak,cyclical,1.0,0
+2026-10-09,ECL,Ecolab Inc.,48.37,Weak,cyclical,1.0,0
+2026-10-09,OKE,"ONEOK, Inc.",48.34,Weak,cyclical,1.0,0
+2026-10-09,UBS,UBS Group AG,48.26,Weak,cyclical,0.9706,0
+2026-10-09,BCS,Barclays PLC,48.24,Weak,cyclical,0.9216,0
+2026-10-09,RHHBY,Roche Holding AG,48.23,Weak,cyclical,0.7525,1
+2026-10-09,HUBB,Hubbell Incorporated,48.21,Weak,cyclical,1.0,0
+2026-10-09,WMB,"The Williams Companies, Inc.",48.16,Weak,turnaround,1.0,0
+2026-10-09,ATEN,"A10 Networks, Inc.",48.16,Weak,cyclical,1.0,0
+2026-10-09,CACI,CACI International Inc,48.12,Weak,cyclical,1.0,0
+2026-10-09,GD,General Dynamics Corporation,48.1,Weak,cyclical,1.0,0
+2026-10-09,WMT,Walmart Inc.,48.09,Weak,cyclical,1.0,0
+2026-10-09,TMUS,"T-Mobile US, Inc.",48.07,Weak,cyclical,1.0,0
+2026-10-09,NICE,NICE Ltd.,48.03,Weak,cyclical,1.0,0
+2026-10-09,UNIT,Uniti Group Inc.,47.84,Weak,value,0.9519,0
+2026-10-09,RCL,Royal Caribbean Cruises Ltd.,47.77,Weak,cyclical,1.0,0
+2026-10-09,OTIS,Otis Worldwide Corporation,47.71,Weak,cyclical,0.98,0
+2026-10-09,LYFT,"Lyft, Inc.",47.71,Weak,value,1.0,0
+2026-10-09,ING,ING Groep N.V.,47.69,Weak,cyclical,0.8529,0
+2026-10-09,INTU,Intuit Inc.,47.69,Weak,value,1.0,0
+2026-10-09,TEL,TE Connectivity plc,47.67,Weak,cyclical,1.0,0
+2026-10-09,GPN,Global Payments Inc.,47.66,Weak,cyclical,1.0,0
+2026-10-09,SBUX,Starbucks Corporation,47.54,Weak,turnaround,0.9804,0
+2026-10-09,PG,The Procter & Gamble Company,47.52,Weak,cyclical,1.0,0
+2026-10-09,AZO,"AutoZone, Inc.",47.5,Weak,cyclical,0.9804,0
+2026-10-09,RCUS,"Arcus Biosciences, Inc.",47.47,Weak,cyclical,0.8218,0
+2026-10-09,PHG,Koninklijke Philips N.V.,47.46,Weak,turnaround,1.0,0
+2026-10-09,SPGI,S&P Global Inc.,47.37,Weak,cyclical,1.0,0
+2026-10-09,BRK-B,Berkshire Hathaway Inc.,47.33,Weak,turnaround,0.9706,0
+2026-10-09,EXE,Expand Energy Corporation,47.33,Weak,cyclical,1.0,0
+2026-10-09,DRS,"Leonardo DRS, Inc.",47.33,Weak,cyclical,1.0,0
+2026-10-09,CFG,"Citizens Financial Group, Inc.",47.3,Weak,cyclical,0.9706,0
+2026-10-09,ALGN,"Align Technology, Inc.",47.3,Weak,cyclical,1.0,0
+2026-10-09,BILL,"BILL Holdings, Inc.",47.29,Weak,cyclical,0.93,0
+2026-10-09,ATLKY,Atlas Copco AB (publ),47.28,Weak,cyclical,1.0,0
+2026-10-09,CYBR.JK,PT ITSEC Asia Tbk,47.27,Weak,compounder,0.93,0
+2026-10-09,COR,"Cencora, Inc.",47.25,Weak,cyclical,0.9802,0
+2026-10-09,HXL,Hexcel Corporation,47.16,Weak,cyclical,1.0,0
+2026-10-09,TMO,Thermo Fisher Scientific Inc.,47.14,Weak,cyclical,1.0,0
+2026-10-09,NEPH,NEPH,47.1,Weak,growth,1.0,0
+2026-10-09,TDY,Teledyne Technologies Incorporated,47.08,Weak,cyclical,1.0,0
+2026-10-09,COF,Capital One Financial Corporation,46.99,Weak,growth,0.9706,0
+2026-10-09,MDT,Medtronic plc,46.95,Weak,cyclical,1.0,0
+2026-10-09,SPSC,"SPS Commerce, Inc.",46.94,Weak,cyclical,1.0,0
+2026-10-09,HON,Honeywell International Inc.,46.92,Weak,cyclical,1.0,0
+2026-10-09,XPO,"XPO, Inc.",46.92,Weak,cyclical,1.0,0
+2026-10-09,LH,Labcorp Holdings Inc.,46.92,Weak,cyclical,1.0,0
+2026-10-09,ARQQ,Arqit Quantum Inc.,46.88,Weak,value,0.76,1
+2026-10-09,STZ,"Constellation Brands, Inc.",46.82,Weak,cyclical,1.0,0
+2026-10-09,WVR.JO,Weaver Fintech Ltd,46.79,Weak,cyclical,0.7549,1
+2026-10-09,APD,"Air Products and Chemicals, Inc.",46.74,Weak,cyclical,0.9703,0
+2026-10-09,BAND,Bandwidth Inc.,46.74,Weak,growth,1.0,0
+2026-10-09,KMI,"Kinder Morgan, Inc.",46.73,Weak,cyclical,1.0,0
+2026-10-09,GFS,GLOBALFOUNDRIES Inc.,46.66,Weak,value,1.0,0
+2026-10-09,LPLA,LPL Financial Holdings Inc.,46.66,Weak,growth,1.0,0
+2026-10-09,VLTO,Veralto Corporation,46.64,Weak,cyclical,1.0,0
+2026-10-09,LIN,Linde plc,46.61,Weak,cyclical,1.0,0
+2026-10-09,BR,"Broadridge Financial Solutions, Inc.",46.54,Weak,cyclical,1.0,0
+2026-10-09,PTON,"Peloton Interactive, Inc.",46.54,Weak,turnaround,0.9804,0
+2026-10-09,MOD,Modine Manufacturing Company,46.53,Weak,growth,1.0,0
+2026-10-09,TREX,"Trex Company, Inc.",46.5,Weak,cyclical,1.0,0
+2026-10-09,TD,The Toronto-Dominion Bank,46.45,Weak,cyclical,0.9706,0
+2026-10-09,EL,The Estée Lauder Companies Inc.,46.45,Weak,cyclical,1.0,0
+2026-10-09,NXPI,NXP Semiconductors N.V.,46.43,Weak,turnaround,1.0,0
+2026-10-09,HSIC,"Henry Schein, Inc.",46.42,Weak,cyclical,1.0,0
+2026-10-09,IMVT,"Immunovant, Inc.",46.4,Weak,cyclical,0.8416,0
+2026-10-09,DIOD,Diodes Incorporated,46.32,Weak,cyclical,1.0,0
+2026-10-09,CSX,CSX Corporation,46.31,Weak,cyclical,1.0,0
+2026-10-09,GNRC,Generac Holdings Inc.,46.31,Weak,cyclical,1.0,0
+2026-10-09,CCL,Carnival Corporation Ltd.,46.29,Weak,cyclical,1.0,0
+2026-10-09,AOS,A. O. Smith Corporation,46.23,Weak,cyclical,1.0,0
+2026-10-09,PDD,PDD Holdings Inc.,46.2,Weak,value,1.0,0
+2026-10-09,MET,"MetLife, Inc.",46.18,Weak,cyclical,0.9706,0
+2026-10-09,ON,ON Semiconductor Corporation,46.13,Weak,cyclical,1.0,0
+2026-10-09,DIS,The Walt Disney Company,46.11,Weak,cyclical,1.0,0
+2026-10-09,INTC,Intel Corporation,46.1,Weak,cyclical,0.93,0
+2026-10-09,BWA,BorgWarner Inc.,46.1,Weak,cyclical,1.0,0
+2026-10-09,BRZE,"Braze, Inc.",46.08,Weak,growth,1.0,0
+2026-10-09,NVCR,NovoCure Limited,46.07,Weak,cyclical,1.0,0
+2026-10-09,PSA,Public Storage,46.05,Weak,cyclical,1.0,0
+2026-10-09,BIIB,Biogen Inc.,46.01,Weak,cyclical,1.0,0
+2026-10-09,RIVN,"Rivian Automotive, Inc.",45.97,Weak,growth,1.0,0
+2026-10-09,CCJ,Cameco Corporation,45.96,Weak,cyclical,1.0,0
+2026-10-09,NVS,Novartis AG,45.87,Weak,cyclical,1.0,0
+2026-10-09,TXRH,"Texas Roadhouse, Inc.",45.82,Weak,cyclical,1.0,0
+2026-10-09,D,"Dominion Energy, Inc.",45.81,Weak,cyclical,1.0,0
+2026-10-09,ARCB,ArcBest Corporation,45.74,Weak,cyclical,0.93,0
+2026-10-09,DNLI,Denali Therapeutics Inc.,45.72,Weak,cyclical,0.8911,0
+2026-10-09,RNST,Renasant Corporation,45.72,Weak,turnaround,0.9706,0
+2026-10-09,AZN,AstraZeneca PLC,45.7,Weak,cyclical,1.0,0
+2026-10-09,SSNC,"SS&C Technologies Holdings, Inc.",45.69,Weak,cyclical,1.0,0
+2026-10-09,BAX,Baxter International Inc.,45.68,Weak,cyclical,1.0,0
+2026-10-09,CALX,"Calix, Inc.",45.65,Weak,turnaround,0.93,0
+2026-10-09,AVB,"AvalonBay Communities, Inc.",45.6,Weak,cyclical,0.875,0
+2026-10-09,VMC,Vulcan Materials Company,45.55,Weak,cyclical,1.0,0
+2026-10-09,PPG,"PPG Industries, Inc.",45.47,Weak,cyclical,1.0,0
+2026-10-09,HSY,The Hershey Company,45.46,Weak,cyclical,1.0,0
+2026-10-09,ETR,Entergy Corporation,45.44,Weak,cyclical,1.0,0
+2026-10-09,AMSC,American Superconductor Corporation,45.37,Weak,value,1.0,0
+2026-10-09,TASK,"TaskUs, Inc.",45.34,Weak,cyclical,1.0,0
+2026-10-09,CPRT,"Copart, Inc.",45.25,Weak,value,1.0,0
+2026-10-09,NCLH,Norwegian Cruise Line Holdings Ltd.,45.23,Weak,value,1.0,0
+2026-10-09,EIX,Edison International,45.22,Weak,cyclical,1.0,0
+2026-10-09,NVO,Novo Nordisk A/S,45.19,Weak,compounder,1.0,0
+2026-10-09,RXO,"RXO, Inc.",45.13,Weak,cyclical,1.0,0
+2026-10-09,AMBA,"Ambarella, Inc.",45.05,Weak,cyclical,1.0,0
+2026-10-09,RPM,RPM International Inc.,45.01,Weak,cyclical,1.0,0
+2026-10-09,AMH,American Homes 4 Rent,45.0,Weak,cyclical,1.0,0
+2026-10-09,RF,Regions Financial Corporation,44.97,Weak,cyclical,0.9706,0
+2026-10-09,BAH,Booz Allen Hamilton Holding Corporation,44.88,Weak,cyclical,1.0,0
+2026-10-09,EVTC,"EVERTEC, Inc.",44.87,Weak,cyclical,1.0,0
+2026-10-09,PEP,"PepsiCo, Inc.",44.85,Weak,cyclical,1.0,0
+2026-10-09,NCNO,"nCino, Inc.",44.85,Weak,turnaround,1.0,0
+2026-10-09,CDW,CDW Corporation,44.78,Weak,cyclical,1.0,0
+2026-10-09,HUBS,"HubSpot, Inc.",44.78,Weak,turnaround,1.0,0
+2026-10-09,AXTI,"AXT, Inc.",44.78,Weak,growth,1.0,0
+2026-10-09,PLD,"Prologis, Inc.",44.77,Weak,cyclical,1.0,0
+2026-10-09,NDAQ,"Nasdaq, Inc.",44.77,Weak,cyclical,1.0,0
+2026-10-09,VRSK,"Verisk Analytics, Inc.",44.72,Weak,cyclical,0.98,0
+2026-10-09,DUOL,"Duolingo, Inc.",44.69,Weak,value,1.0,0
+2026-10-09,LYG,Lloyds Banking Group plc,44.67,Weak,cyclical,0.8529,0
+2026-10-09,HBAN,Huntington Bancshares Incorporated,44.64,Weak,cyclical,0.9706,0
+2026-10-09,OMC,Omnicom Group Inc.,44.56,Weak,growth,1.0,0
+2026-10-09,DE,Deere & Company,44.51,Weak,cyclical,1.0,0
+2026-10-09,WATT,Energous Corporation,44.5,Weak,growth,1.0,0
+2026-10-09,UNH,UnitedHealth Group Incorporated,44.45,Weak,turnaround,1.0,0
+2026-10-09,KVYO,"Klaviyo, Inc.",44.43,Weak,growth,1.0,0
+2026-10-09,NNN,"NNN REIT, Inc.",44.31,Weak,cyclical,1.0,0
+2026-10-09,MRAAY,"Murata Manufacturing Co., Ltd.",44.17,Weak,cyclical,0.88,0
+2026-10-09,CFRUY,Compagnie Financière Richemont SA,44.11,Weak,cyclical,0.7549,1
+2026-10-09,UPST,"Upstart Holdings, Inc.",44.0,Weak,growth,0.9706,0
+2026-10-09,ALB,Albemarle Corporation,43.89,Weak,growth,1.0,0
+2026-10-09,AYI,Acuity Inc.,43.84,Weak,cyclical,1.0,0
+2026-10-09,TTD,"The Trade Desk, Inc.",43.74,Weak,value,1.0,0
+2026-10-09,CMC,Commercial Metals Company,43.68,Weak,growth,1.0,0
+2026-10-09,CAMP,CAMP,43.63,Weak,value,0.92,0
+2026-10-09,BEAM,Beam Therapeutics Inc.,43.58,Weak,cyclical,0.9505,0
+2026-10-09,XYL,Xylem Inc.,43.51,Weak,cyclical,1.0,0
+2026-10-09,PKG,Packaging Corporation of America,43.44,Weak,cyclical,1.0,0
+2026-10-09,PHR,"Phreesia, Inc.",43.44,Weak,turnaround,1.0,0
+2026-10-09,EQT,EQT Corporation,43.3,Weak,cyclical,1.0,0
+2026-10-09,AEP,"American Electric Power Company, Inc.",43.26,Weak,cyclical,1.0,0
+2026-10-09,DHR,Danaher Corporation,43.23,Weak,turnaround,1.0,0
+2026-10-09,PENN,"PENN Entertainment, Inc.",43.18,Weak,turnaround,1.0,0
+2026-10-09,NSC,Norfolk Southern Corporation,43.15,Weak,cyclical,1.0,0
+2026-10-09,ABCL,AbCellera Biologics Inc.,43.13,Weak,cyclical,0.9505,0
+2026-10-09,ESS,"Essex Property Trust, Inc.",43.12,Weak,cyclical,1.0,0
+2026-10-09,AGCO,AGCO Corporation,43.08,Weak,cyclical,1.0,0
+2026-10-09,BALL,Ball Corporation,43.06,Weak,cyclical,1.0,0
+2026-10-09,AON,Aon plc,43.03,Weak,cyclical,1.0,0
+2026-10-09,EQR,Equity Residential,42.96,Weak,cyclical,0.875,0
+2026-10-09,CWEN,"Clearway Energy, Inc.",42.92,Weak,growth,1.0,0
+2026-10-09,CERT,"Certara, Inc.",42.86,Weak,cyclical,0.9307,0
+2026-10-09,KTOS,"Kratos Defense & Security Solutions, Inc.",42.7,Weak,turnaround,1.0,0
+2026-10-09,OPCH,"Option Care Health, Inc.",42.69,Weak,cyclical,1.0,0
+2026-10-09,BA,The Boeing Company,42.61,Weak,cyclical,0.98,0
+2026-10-09,BEKE,KE Holdings Inc.,42.52,Weak,turnaround,1.0,0
+2026-10-09,QCOM,QUALCOMM Incorporated,42.42,Weak,cyclical,1.0,0
+2026-10-09,FTV,Fortive Corporation,42.39,Weak,cyclical,1.0,0
+2026-10-09,BMRN,BioMarin Pharmaceutical Inc.,42.38,Weak,cyclical,1.0,0
+2026-10-09,CEG,Constellation Energy Corporation,42.31,Weak,cyclical,1.0,0
+2026-10-09,VZ,Verizon Communications Inc.,42.29,Weak,cyclical,1.0,0
+2026-10-09,SRPT,"Sarepta Therapeutics, Inc.",42.29,Weak,cyclical,0.9307,0
+2026-10-09,ZTS,Zoetis Inc.,42.28,Weak,value,1.0,0
+2026-10-09,MNDY,monday.com Ltd.,42.28,Weak,growth,1.0,0
+2026-10-09,GSK,GSK plc,42.26,Weak,cyclical,1.0,0
+2026-10-09,FCEL,"FuelCell Energy, Inc.",42.25,Weak,cyclical,1.0,0
+2026-10-09,BSY,"Bentley Systems, Incorporated",42.23,Weak,cyclical,1.0,0
+2026-10-09,BAYRY,Bayer Aktiengesellschaft,42.2,Weak,turnaround,1.0,0
+2026-10-09,CUBE,CubeSmart,42.17,Weak,cyclical,1.0,0
+2026-10-09,LNT,Alliant Energy Corporation,42.13,Weak,cyclical,1.0,0
+2026-10-09,SONY,Sony Group Corporation,42.1,Weak,cyclical,1.0,0
+2026-10-09,LYB,LyondellBasell Industries N.V.,41.97,Weak,turnaround,1.0,0
+2026-10-09,PRGO,Perrigo Company plc,41.96,Weak,turnaround,1.0,0
+2026-10-09,PPL,PPL Corporation,41.85,Weak,cyclical,1.0,0
+2026-10-09,DY,"Dycom Industries, Inc.",41.75,Weak,value,1.0,0
+2026-10-09,HIMS,"Hims & Hers Health, Inc.",41.72,Weak,value,0.9307,0
+2026-10-09,REXR,"Rexford Industrial Realty, Inc.",41.72,Weak,cyclical,0.9712,0
+2026-10-09,EXR,Extra Space Storage Inc.,41.68,Weak,turnaround,1.0,0
+2026-10-09,CEVA,"CEVA, Inc.",41.67,Weak,cyclical,1.0,0
+2026-10-09,GWRE,"Guidewire Software, Inc.",41.65,Weak,cyclical,1.0,0
+2026-10-09,STM,STMicroelectronics N.V.,41.63,Weak,growth,1.0,0
+2026-10-09,DOW,Dow Inc.,41.6,Weak,turnaround,1.0,0
+2026-10-09,CTSH,Cognizant Technology Solutions Corporation,41.52,Weak,cyclical,1.0,0
+2026-10-09,VICI,VICI Properties Inc.,41.44,Weak,cyclical,1.0,0
+2026-10-09,HAL,Halliburton Company,41.36,Weak,cyclical,1.0,0
+2026-10-09,IBM,International Business Machines Corporation,41.35,Weak,cyclical,1.0,0
+2026-10-09,MCD,McDonald's Corporation,41.33,Weak,cyclical,0.9804,0
+2026-10-09,SAIA,"Saia, Inc.",41.3,Weak,cyclical,1.0,0
+2026-10-09,IR,Ingersoll Rand Inc.,41.16,Weak,turnaround,1.0,0
+2026-10-09,FIS,"Fidelity National Information Services, Inc.",41.05,Weak,value,0.93,0
+2026-10-09,ASAN,"Asana, Inc.",41.02,Weak,cyclical,1.0,0
+2026-10-09,CXM,"Sprinklr, Inc.",40.85,Weak,turnaround,1.0,0
+2026-10-09,DG,Dollar General Corporation,40.83,Weak,cyclical,1.0,0
+2026-10-09,SYK,Stryker Corporation,40.8,Weak,cyclical,1.0,0
+2026-10-09,F,Ford Motor Company,40.78,Weak,cyclical,0.9314,0
+2026-10-09,ED,"Consolidated Edison, Inc.",40.59,Weak,cyclical,1.0,0
+2026-10-09,ACM,AECOM,40.58,Weak,value,0.93,0
+2026-10-09,ACLS,"Axcelis Technologies, Inc.",40.56,Weak,cyclical,1.0,0
+2026-10-09,VALE,Vale S.A.,40.34,Weak,cyclical,1.0,0
+2026-10-09,TDOC,"Teladoc Health, Inc.",40.28,Weak,value,1.0,0
+2026-10-09,AWK,"American Water Works Company, Inc.",40.26,Weak,cyclical,1.0,0
+2026-10-09,JD,"JD.com, Inc.",40.25,Weak,cyclical,1.0,0
+2026-10-09,CAMT,Camtek Ltd.,40.04,Weak,cyclical,0.93,0
+2026-10-09,NOW,"ServiceNow, Inc.",40.03,Weak,cyclical,1.0,0
+2026-10-09,CAG,"Conagra Brands, Inc.",39.99,Avoid,cyclical,0.9703,0
+2026-10-09,LDOS,"Leidos Holdings, Inc.",39.97,Avoid,value,1.0,0
+2026-10-09,2936.T,BASE FOOD Inc.,39.87,Avoid,cyclical,0.7921,1
+2026-10-09,GOTO.JK,PT GoTo Gojek Tokopedia Tbk,39.86,Avoid,value,0.93,0
+2026-10-09,ROP,"Roper Technologies, Inc.",39.84,Avoid,cyclical,1.0,0
+2026-10-09,ATO,Atmos Energy Corporation,39.76,Avoid,cyclical,1.0,0
+2026-10-09,ZS,"Zscaler, Inc.",39.76,Avoid,growth,1.0,0
+2026-10-09,CVS,CVS Health Corporation,39.71,Avoid,cyclical,0.9307,0
+2026-10-09,O,Realty Income Corporation,39.7,Avoid,turnaround,1.0,0
+2026-10-09,LEA,Lear Corporation,39.66,Avoid,cyclical,1.0,0
+2026-10-09,NRG,"NRG Energy, Inc.",39.64,Avoid,turnaround,1.0,0
+2026-10-09,SIEGY,Siemens Aktiengesellschaft,39.56,Avoid,cyclical,1.0,0
+2026-10-09,UUUU,Energy Fuels Inc.,39.52,Avoid,value,1.0,0
+2026-10-09,INFY,Infosys Limited,39.39,Avoid,cyclical,1.0,0
+2026-10-09,AKAM,"Akamai Technologies, Inc.",39.29,Avoid,cyclical,1.0,0
+2026-10-09,DRVN,Driven Brands Holdings Inc.,39.13,Avoid,cyclical,1.0,0
+2026-10-09,CMCSA,Comcast Corporation,39.11,Avoid,cyclical,1.0,0
+2026-10-09,BWXT,"BWX Technologies, Inc.",39.1,Avoid,value,1.0,0
+2026-10-09,WIX,Wix.com Ltd.,39.1,Avoid,value,0.91,0
+2026-10-09,BSX,Boston Scientific Corporation,39.09,Avoid,value,1.0,0
+2026-10-09,MNDTR.IS,Mondi Tire Kutsan Kagit ve Ambalaj Sanayi A.S.,39.03,Avoid,cyclical,0.6373,1
+2026-10-09,NTLA,"Intellia Therapeutics, Inc.",38.94,Avoid,value,0.8911,0
+2026-10-09,DNZOY,DENSO Corporation,38.92,Avoid,cyclical,0.7549,1
+2026-10-09,DUK,Duke Energy Corporation,38.89,Avoid,cyclical,1.0,0
+2026-10-09,SEER,SEER,38.83,Avoid,cyclical,1.0,0
+2026-10-09,SO,The Southern Company,38.73,Avoid,cyclical,1.0,0
+2026-10-09,LHX,"L3Harris Technologies, Inc.",38.71,Avoid,value,1.0,0
+2026-10-09,POWI,"Power Integrations, Inc.",38.64,Avoid,turnaround,0.97,0
+2026-10-09,GM,General Motors Company,38.61,Avoid,cyclical,1.0,0
+2026-10-09,HD,"The Home Depot, Inc.",38.56,Avoid,cyclical,1.0,0
+2026-10-09,AIR,AAR Corp.,38.56,Avoid,growth,1.0,0
+2026-10-09,MLM,"Martin Marietta Materials, Inc.",38.55,Avoid,cyclical,1.0,0
+2026-10-09,WTRG,"Essential Utilities, Inc.",38.53,Avoid,cyclical,1.0,0
+2026-10-09,GDS,GDS Holdings Limited,38.5,Avoid,turnaround,1.0,0
+2026-10-09,BTAI,BTAI,38.48,Avoid,growth,0.93,0
+2026-10-09,COLD,"Americold Realty Trust, Inc.",38.38,Avoid,cyclical,0.9712,0
+2026-10-09,UPS,"United Parcel Service, Inc.",38.35,Avoid,cyclical,1.0,0
+2026-10-09,WULF,TeraWulf Inc.,38.11,Avoid,value,0.8824,0
+2026-10-09,MAA,"Mid-America Apartment Communities, Inc.",38.08,Avoid,cyclical,1.0,0
+2026-10-09,MRCY,"Mercury Systems, Inc.",38.03,Avoid,value,1.0,0
+2026-10-09,ORCL,Oracle Corporation,37.95,Avoid,growth,1.0,0
+2026-10-09,TXT,Textron Inc.,37.94,Avoid,cyclical,1.0,0
+2026-10-09,HIMX,"Himax Technologies, Inc.",37.93,Avoid,cyclical,1.0,0
+2026-10-09,LOW,"Lowe's Companies, Inc.",37.87,Avoid,cyclical,0.9804,0
+2026-10-09,AIG,"American International Group, Inc.",37.87,Avoid,cyclical,0.9706,0
+2026-10-09,MOH,"Molina Healthcare, Inc.",37.85,Avoid,cyclical,1.0,0
+2026-10-09,DKNG,DraftKings Inc.,37.84,Avoid,value,0.9314,0
+2026-10-09,AAON,"AAON, Inc.",37.76,Avoid,growth,1.0,0
+2026-10-09,QUBT,Quantum Computing Inc.,37.76,Avoid,growth,0.93,0
+2026-10-09,COIN,"Coinbase Global, Inc.",37.73,Avoid,value,0.9314,0
+2026-10-09,CORZ,"Core Scientific, Inc.",37.71,Avoid,value,0.91,0
+2026-10-09,EXC,Exelon Corporation,37.56,Avoid,cyclical,1.0,0
+2026-10-09,BDC,Belden Inc.,37.51,Avoid,cyclical,1.0,0
+2026-10-09,ALLY,Ally Financial Inc.,37.48,Avoid,cyclical,0.9706,0
+2026-10-09,LULU,lululemon athletica inc.,37.4,Avoid,value,1.0,0
+2026-10-09,GFAI,GFAI,37.28,Avoid,value,0.78,0
+2026-10-09,LUMN,"Lumen Technologies, Inc.",37.1,Avoid,value,0.91,0
+2026-10-09,SWKS,"Skyworks Solutions, Inc.",37.07,Avoid,cyclical,1.0,0
+2026-10-09,CE,Celanese Corporation,36.98,Avoid,value,0.9703,0
+2026-10-09,GEHC,GE HealthCare Technologies Inc.,36.83,Avoid,cyclical,1.0,0
+2026-10-09,ARCT,Arcturus Therapeutics Holdings Inc.,36.79,Avoid,value,0.8812,0
+2026-10-09,XPEV,XPeng Inc.,36.64,Avoid,value,0.8824,0
+2026-10-09,SNY,Sanofi,36.6,Avoid,cyclical,1.0,0
+2026-10-09,MDLZ,"Mondelez International, Inc.",36.55,Avoid,turnaround,1.0,0
+2026-10-09,XEL,Xcel Energy Inc.,36.47,Avoid,cyclical,1.0,0
+2026-10-09,SPOK,"Spok Holdings, Inc.",36.47,Avoid,cyclical,1.0,0
+2026-10-09,TFX,Teleflex Incorporated,36.46,Avoid,cyclical,1.0,0
+2026-10-09,TCEHY,Tencent Holdings Limited,36.44,Avoid,cyclical,0.95,0
+2026-10-09,FE,FirstEnergy Corp.,36.39,Avoid,cyclical,1.0,0
+2026-10-09,KPTI,Karyopharm Therapeutics Inc.,36.39,Avoid,value,0.9307,0
+2026-10-09,RKLB,Rocket Lab Corporation,36.36,Avoid,growth,1.0,0
+2026-10-09,BXP,"BXP, Inc.",36.16,Avoid,cyclical,1.0,0
+2026-10-09,CRSP,CRISPR Therapeutics AG,36.08,Avoid,cyclical,0.8911,0
+2026-10-09,MKC,"McCormick & Company, Incorporated",36.02,Avoid,cyclical,1.0,0
+2026-10-09,CPRI,Capri Holdings Limited,36.02,Avoid,value,0.9804,0
+2026-10-09,HII,"Huntington Ingalls Industries, Inc.",35.92,Avoid,cyclical,1.0,0
+2026-10-09,KKR,KKR & Co. Inc.,35.87,Avoid,cyclical,1.0,0
+2026-10-09,CMS,CMS Energy Corporation,35.82,Avoid,cyclical,1.0,0
+2026-10-09,BBAI,BBAI,35.8,Avoid,value,1.0,0
+2026-10-09,TSLA,"Tesla, Inc.",35.77,Avoid,cyclical,1.0,0
+2026-10-09,CI,The Cigna Group,35.77,Avoid,cyclical,1.0,0
+2026-10-09,ASTS,"AST SpaceMobile, Inc.",35.73,Avoid,cyclical,0.93,0
+2026-10-09,WEC,"WEC Energy Group, Inc.",35.62,Avoid,cyclical,1.0,0
+2026-10-09,KHC,The Kraft Heinz Company,35.56,Avoid,cyclical,1.0,0
+2026-10-09,EMN,Eastman Chemical Company,35.52,Avoid,cyclical,1.0,0
+2026-10-09,NOK,Nokia Oyj,35.47,Avoid,cyclical,1.0,0
+2026-10-09,VERX,"Vertex, Inc.",35.37,Avoid,turnaround,1.0,0
+2026-10-09,ACHR,Archer Aviation Inc.,35.32,Avoid,value,0.9,0
+2026-10-09,BKSY,BlackSky Technology Inc.,35.28,Avoid,growth,1.0,0
+2026-10-09,MSTR,Strategy Inc,35.08,Avoid,value,0.86,0
+2026-10-09,PCAR,PACCAR Inc,34.95,Avoid,cyclical,1.0,0
+2026-10-09,TRMB,Trimble Inc.,34.92,Avoid,cyclical,0.93,0
+2026-10-09,NTGR,"NETGEAR, Inc.",34.88,Avoid,cyclical,1.0,0
+2026-10-09,GPC,Genuine Parts Company,34.8,Avoid,cyclical,1.0,0
+2026-10-09,NEE,"NextEra Energy, Inc.",34.65,Avoid,turnaround,1.0,0
+2026-10-09,PCG,PG&E Corporation,34.63,Avoid,cyclical,1.0,0
+2026-10-09,NI,NiSource Inc.,34.59,Avoid,cyclical,1.0,0
+2026-10-09,OPAD,Offerpad Solutions Inc.,34.54,Avoid,value,1.0,0
+2026-10-09,MOMO,Hello Group Inc.,34.51,Avoid,turnaround,1.0,0
+2026-10-09,RARE,Ultragenyx Pharmaceutical Inc.,34.49,Avoid,value,0.9802,0
+2026-10-09,QFIN,"Qfin Holdings, Inc.",34.47,Avoid,cyclical,0.9706,0
+2026-10-09,CHPT,"ChargePoint Holdings, Inc.",34.4,Avoid,value,1.0,0
+2026-10-09,WSO,"Watsco, Inc.",34.37,Avoid,cyclical,1.0,0
+2026-10-09,SMNNY,Shimano Inc.,34.29,Avoid,cyclical,0.7549,1
+2026-10-09,FUJIY,FUJIFILM Holdings Corporation,34.27,Avoid,cyclical,0.78,0
+2026-10-09,MBLY,Mobileye Global Inc.,34.09,Avoid,value,0.951,0
+2026-10-09,NKE,"NIKE, Inc.",33.99,Avoid,turnaround,1.0,0
+2026-10-09,CLX,The Clorox Company,33.89,Avoid,cyclical,0.9505,0
+2026-10-09,PRCT,PROCEPT BioRobotics Corporation,33.86,Avoid,cyclical,1.0,0
+2026-10-09,FWRD,Forward Air Corporation,33.86,Avoid,value,0.93,0
+2026-10-09,ENVX,Enovix Corporation,33.72,Avoid,value,0.95,0
+2026-10-09,EPAM,"EPAM Systems, Inc.",33.61,Avoid,cyclical,1.0,0
+2026-10-09,FANUY,Fanuc Corporation,33.6,Avoid,cyclical,0.73,1
+2026-10-09,PRIM,Primoris Services Corporation,33.56,Avoid,value,0.93,0
+2026-10-09,IREN,IREN Limited,33.54,Avoid,value,0.9314,0
+2026-10-09,KMX,"CarMax, Inc.",33.44,Avoid,cyclical,1.0,0
+2026-10-09,CSGP,"CoStar Group, Inc.",33.36,Avoid,turnaround,1.0,0
+2026-10-09,WYNN,"Wynn Resorts, Limited",33.33,Avoid,turnaround,0.9804,0
+2026-10-09,LVS,Las Vegas Sands Corp.,33.32,Avoid,value,0.9804,0
+2026-10-09,GLOB,Globant S.A.,33.2,Avoid,turnaround,1.0,0
+2026-10-09,SOFI,"SoFi Technologies, Inc.",33.15,Avoid,growth,0.9706,0
+2026-10-09,MGM,MGM Resorts International,33.15,Avoid,turnaround,1.0,0
+2026-10-09,SPIR,"Spire Global, Inc.",33.11,Avoid,value,1.0,0
+2026-10-09,CHTR,"Charter Communications, Inc.",33.09,Avoid,cyclical,1.0,0
+2026-10-09,CNH,CNH Industrial N.V.,33.03,Avoid,cyclical,1.0,0
+2026-10-09,SOUN,"SoundHound AI, Inc.",32.68,Avoid,growth,1.0,0
+2026-10-09,SIFY,Sify Technologies Limited,32.44,Avoid,turnaround,0.95,0
+2026-10-09,NOC,Northrop Grumman Corporation,32.36,Avoid,cyclical,1.0,0
+2026-10-09,SW,Smurfit Westrock Plc,32.35,Avoid,turnaround,1.0,0
+2026-10-09,RGTI,"Rigetti Computing, Inc.",32.21,Avoid,value,0.93,0
+2026-10-09,ABT,Abbott Laboratories,31.96,Avoid,cyclical,1.0,0
+2026-10-09,BABA,Alibaba Group Holding Limited,31.74,Avoid,cyclical,1.0,0
+2026-10-09,CLF,Cleveland-Cliffs Inc.,31.66,Avoid,cyclical,1.0,0
+2026-10-09,CCOI,"Cogent Communications Holdings, Inc.",31.66,Avoid,turnaround,1.0,0
+2026-10-09,WOLF,"Wolfspeed, Inc.",31.55,Avoid,value,0.93,0
+2026-10-09,CPT,Camden Property Trust,31.52,Avoid,cyclical,1.0,0
+2026-10-09,AEVA,"Aeva Technologies, Inc.",31.37,Avoid,value,0.91,0
+2026-10-09,RBLX,Roblox Corporation,31.35,Avoid,growth,1.0,0
+2026-10-09,RXRX,RXRX,31.26,Avoid,cyclical,1.0,0
+2026-10-09,CLSK,"CleanSpark, Inc.",31.23,Avoid,value,0.9314,0
+2026-10-09,EU,EU,30.94,Avoid,cyclical,0.93,0
+2026-10-09,APLD,Applied Digital Corporation,30.85,Avoid,cyclical,0.93,0
+2026-10-09,PNR,Pentair plc,30.83,Avoid,cyclical,1.0,0
+2026-10-09,SRE,Sempra,30.82,Avoid,turnaround,1.0,0
+2026-10-09,VC,Visteon Corporation,30.75,Avoid,cyclical,1.0,0
+2026-10-09,POOL,Pool Corporation,30.68,Avoid,cyclical,1.0,0
+2026-10-09,POET,POET Technologies Inc.,30.21,Avoid,growth,0.9,0
+2026-10-09,LCID,"Lucid Group, Inc.",30.2,Avoid,cyclical,0.951,0
+2026-10-09,VNET,"VNET Group, Inc.",29.84,Avoid,value,0.93,0
+2026-10-09,CARR,Carrier Global Corporation,29.75,Avoid,cyclical,1.0,0
+2026-10-09,NIO,NIO Inc.,29.29,Avoid,growth,0.951,0
+2026-10-09,URG,URG,29.07,Avoid,growth,1.0,0
+2026-10-09,RPD,"Rapid7, Inc.",29.01,Avoid,cyclical,1.0,0
+2026-10-09,IP,International Paper Company,28.91,Avoid,cyclical,0.9314,0
+2026-10-09,AI,"C3.ai, Inc.",28.89,Avoid,cyclical,1.0,0
+2026-10-09,ENPH,"Enphase Energy, Inc.",28.84,Avoid,cyclical,1.0,0
+2026-10-09,LEU,Centrus Energy Corp.,28.54,Avoid,cyclical,1.0,0
+2026-10-09,SEDG,"SolarEdge Technologies, Inc.",28.43,Avoid,cyclical,1.0,0
+2026-10-09,ALKT,"Alkami Technology, Inc.",28.25,Avoid,cyclical,1.0,0
+2026-10-09,OPEN,Opendoor Technologies Inc.,28.08,Avoid,value,0.9712,0
+2026-10-09,FOUR,"Shift4 Payments, Inc.",27.96,Avoid,cyclical,1.0,0
+2026-10-09,HRL,Hormel Foods Corporation,27.83,Avoid,cyclical,1.0,0
+2026-10-09,JOBY,"Joby Aviation, Inc.",27.55,Avoid,cyclical,0.9,0
+2026-10-09,GXO,"GXO Logistics, Inc.",27.5,Avoid,cyclical,1.0,0
+2026-10-09,GIS,"General Mills, Inc.",27.43,Avoid,cyclical,1.0,0
+2026-10-09,RH,RH,27.17,Avoid,cyclical,0.9804,0
+2026-10-09,GOOS,Canada Goose Holdings Inc.,27.14,Avoid,cyclical,1.0,0
+2026-10-09,BIDU,"Baidu, Inc.",27.1,Avoid,value,1.0,0
+2026-10-09,LVMHF,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",26.5,Avoid,cyclical,0.7549,1
+2026-10-09,OKLO,Oklo Inc.,26.36,Avoid,cyclical,0.8846,0
+2026-10-09,UEC,Uranium Energy Corp.,25.33,Avoid,cyclical,0.7549,0
+2026-10-09,MOS,The Mosaic Company,25.31,Avoid,cyclical,0.9703,0
+2026-10-09,HUBG,"Hub Group, Inc.",25.23,Avoid,cyclical,0.88,0
+2026-10-09,IONS,"Ionis Pharmaceuticals, Inc.",25.07,Avoid,cyclical,0.9307,0
+2026-10-09,FISV,"Fiserv, Inc.",24.93,Avoid,value,0.92,0
+2026-10-09,PLTK,PLTK,24.64,Avoid,cyclical,0.98,0
+2026-10-09,IONQ,"IonQ, Inc.",24.42,Avoid,cyclical,0.93,0
+2026-10-09,MP,MP Materials Corp.,24.41,Avoid,growth,1.0,0
+2026-10-09,NTDOY,"Nintendo Co., Ltd.",23.84,Avoid,cyclical,0.73,1
+2026-10-09,NNE,NANO Nuclear Energy Inc.,23.73,Avoid,cyclical,0.9,0
+2026-10-09,CPB,The Campbell's Company,23.68,Avoid,cyclical,0.9703,0
+2026-10-09,PLUG,PLUG,23.31,Avoid,cyclical,1.0,0
+2026-10-09,APTV,Aptiv PLC,22.89,Avoid,cyclical,1.0,0
+2026-10-09,LI,Li Auto Inc.,22.55,Avoid,cyclical,0.9314,0
+2026-10-09,CIFR,Cipher Digital Inc.,21.64,Avoid,cyclical,0.93,0
+2026-10-09,MX,Magnachip Semiconductor Corporation,20.67,Avoid,cyclical,0.93,0
