@@ -1,0 +1,11 @@
+date,rank,ticker,name,close,currency,investment_score,tier,company_type,factor_coverage,low_coverage
+2026-10-23,1,FIX,"Comfort Systems USA, Inc.",1160.8599853515625,USD,80.65,Strong,compounder,1.0,0
+2026-10-23,2,FTNT,"Fortinet, Inc.",179.99000549316406,USD,78.86,Strong,compounder,1.0,0
+2026-10-23,3,QLYS,"Qualys, Inc.",216.6999969482422,USD,77.89,Strong,cyclical,1.0,0
+2026-10-23,4,MU,"Micron Technology, Inc.",877.5499877929688,USD,75.88,Strong,compounder,1.0,0
+2026-10-23,5,NVDA,NVIDIA Corporation,210.9600067138672,USD,74.7,Strong,compounder,1.0,0
+2026-10-23,6,EXPE,"Expedia Group, Inc.",289.010009765625,USD,74.55,Strong,compounder,0.9804,0
+2026-10-23,7,STX,Seagate Technology Holdings plc,630.489990234375,USD,74.5,Strong,compounder,0.98,0
+2026-10-23,8,DAVE,Dave Inc.,354.6000061035156,USD,74.47,Strong,compounder,1.0,0
+2026-10-23,9,ALL,The Allstate Corporation,253.19000244140625,USD,74.04,Strong,compounder,0.9706,0
+2026-10-23,10,PLTR,Palantir Technologies Inc.,196.75,USD,73.95,Strong,compounder,1.0,0
