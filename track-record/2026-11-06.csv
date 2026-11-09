@@ -1,0 +1,11 @@
+date,rank,ticker,name,close,currency,investment_score,tier,company_type,factor_coverage,low_coverage
+2026-11-06,1,MU,"Micron Technology, Inc.",690.0,USD,78.74,Strong,compounder,1.0,0
+2026-11-06,2,NEM,Newmont Corporation,120.91000366210938,USD,77.06,Strong,compounder,1.0,0
+2026-11-06,3,GEV,GE Vernova Inc.,774.1099853515625,USD,76.88,Strong,growth,1.0,0
+2026-11-06,4,ALL,The Allstate Corporation,254.80999755859375,USD,76.03,Strong,compounder,0.9706,0
+2026-11-06,5,MANH,"Manhattan Associates, Inc.",252.77999877929688,USD,75.88,Strong,compounder,1.0,0
+2026-11-06,6,ANET,"Arista Networks, Inc.",170.8000030517578,USD,75.87,Strong,compounder,1.0,0
+2026-11-06,7,FTNT,"Fortinet, Inc.",118.83999633789062,USD,75.17,Strong,compounder,1.0,0
+2026-11-06,8,EXPE,"Expedia Group, Inc.",259.239990234375,USD,74.99,Strong,compounder,0.9804,0
+2026-11-06,9,TSM,Taiwan Semiconductor Manufacturing Company Limited,375.44000244140625,USD,74.91,Strong,compounder,1.0,0
+2026-11-06,10,STX,Seagate Technology Holdings plc,460.989990234375,USD,74.73,Strong,compounder,1.0,0
