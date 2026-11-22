@@ -1,0 +1,11 @@
+date,rank,ticker,name,close,currency,investment_score,tier,company_type,factor_coverage,low_coverage
+2026-11-13,1,ANET,"Arista Networks, Inc.",197.2899932861328,USD,81.58,Strong,compounder,1.0,0
+2026-11-13,2,MU,"Micron Technology, Inc.",778.3099975585938,USD,77.93,Strong,compounder,1.0,0
+2026-11-13,3,STX,Seagate Technology Holdings plc,528.2899780273438,USD,75.18,Strong,compounder,1.0,0
+2026-11-13,4,AYA.TO,Aya Gold & Silver Inc.,32.58000183105469,CAD,72.99,Strong,compounder,1.0,0
+2026-11-13,5,MANH,"Manhattan Associates, Inc.",257.1499938964844,USD,72.96,Strong,compounder,1.0,0
+2026-11-13,6,ASML,ASML Holding N.V.,1495.1600341796875,USD,72.48,Strong,compounder,1.0,0
+2026-11-13,7,TSM,Taiwan Semiconductor Manufacturing Company Limited,398.7300109863281,USD,72.43,Strong,compounder,1.0,0
+2026-11-13,8,GEV,GE Vernova Inc.,803.1300048828125,USD,72.23,Strong,growth,1.0,0
+2026-11-13,9,LRCX,Lam Research Corporation,225.9199981689453,USD,72.19,Strong,compounder,1.0,0
+2026-11-13,10,CBOE,"Cboe Global Markets, Inc.",375.4200134277344,USD,72.1,Strong,cyclical,1.0,0
