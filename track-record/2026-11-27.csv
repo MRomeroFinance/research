@@ -1,0 +1,11 @@
+date,rank,ticker,name,close,currency,investment_score,tier,company_type,factor_coverage,low_coverage
+2026-11-27,1,ANET,"Arista Networks, Inc.",174.72999572753906,USD,71.99,Strong,compounder,1.0,0
+2026-11-27,2,MU,"Micron Technology, Inc.",646.9500122070312,USD,70.73,Strong,compounder,1.0,0
+2026-11-27,3,AYA.TO,Aya Gold & Silver Inc.,32.22999954223633,CAD,70.38,Strong,compounder,1.0,0
+2026-11-27,4,MANH,"Manhattan Associates, Inc.",253.36000061035156,USD,69.23,Moderate,compounder,1.0,0
+2026-11-27,5,STX,Seagate Technology Holdings plc,509.6600036621094,USD,68.95,Moderate,compounder,1.0,0
+2026-11-27,6,FTNT,"Fortinet, Inc.",139.47999572753906,USD,68.46,Moderate,compounder,1.0,0
+2026-11-27,7,PLTR,Palantir Technologies Inc.,172.1699981689453,USD,65.87,Moderate,compounder,1.0,0
+2026-11-27,8,VRSN,"VeriSign, Inc.",320.20001220703125,USD,65.55,Moderate,cyclical,0.98,0
+2026-11-27,9,V,Visa Inc.,429.55999755859375,USD,65.18,Moderate,compounder,1.0,0
+2026-11-27,10,AAPL,Apple Inc.,358.5400085449219,USD,65.17,Moderate,cyclical,0.93,0
