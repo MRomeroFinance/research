@@ -1,5 +1,4 @@
-# Databases. The plain *.db pattern misses the auxiliary files and the backups,
-# so both shapes are here.
+# Databases
 *.db
 *.db-*
 *.db.*
@@ -7,7 +6,7 @@
 *.sqlite3
 data_store/
 
-# Credentials, under the names people actually use for them.
+# Credentials
 .env
 .env.*
 *.key
@@ -19,8 +18,7 @@ credentials*
 secrets*
 .netrc
 
-# Spanish drafts. These live in the vault, not in the public repo. Both
-# spellings, because the accented one is how the word is actually written.
+# Spanish drafts
 *-es.md
 *-ES.md
 *analisis*.md
