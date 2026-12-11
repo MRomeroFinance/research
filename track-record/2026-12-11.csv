@@ -1,0 +1,11 @@
+date,rank,ticker,name,close,currency,investment_score,tier,company_type,factor_coverage,low_coverage,scoring_version,fundamentals_source
+2026-12-11,1,ANET,"Arista Networks, Inc.",189.55999755859375,USD,74.09,Strong,compounder,1.0,0,1.2,yfinance-latest
+2026-12-11,2,FTNT,"Fortinet, Inc.",173.11000061035156,USD,73.84,Strong,compounder,1.0,0,1.2,yfinance-latest
+2026-12-11,3,MANH,"Manhattan Associates, Inc.",244.00999450683594,USD,72.48,Strong,compounder,1.0,0,1.2,yfinance-latest
+2026-12-11,4,MU,"Micron Technology, Inc.",756.75,USD,71.19,Strong,compounder,1.0,0,1.2,yfinance-latest
+2026-12-11,5,STX,Seagate Technology Holdings plc,509.5400085449219,USD,69.38,Moderate,compounder,1.0,0,1.2,yfinance-latest
+2026-12-11,6,RELY,"Remitly Global, Inc.",25.34000015258789,USD,69.12,Moderate,growth,1.0,0,1.2,yfinance-latest
+2026-12-11,7,AYA.TO,Aya Gold & Silver Inc.,32.40999984741211,CAD,67.6,Moderate,compounder,1.0,0,1.2,yfinance-latest
+2026-12-11,8,QLYS,"Qualys, Inc.",232.44000244140625,USD,66.94,Moderate,cyclical,1.0,0,1.2,yfinance-latest
+2026-12-11,9,PLTR,Palantir Technologies Inc.,179.8300018310547,USD,66.63,Moderate,compounder,1.0,0,1.2,yfinance-latest
+2026-12-11,10,CBOE,"Cboe Global Markets, Inc.",374.4700012207031,USD,66.56,Moderate,cyclical,1.0,0,1.2,yfinance-latest
