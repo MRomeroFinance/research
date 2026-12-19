@@ -1,0 +1,11 @@
+date,rank,ticker,name,close,currency,investment_score,tier,company_type,factor_coverage,low_coverage,scoring_version,fundamentals_source
+2026-12-18,1,FTNT,"Fortinet, Inc.",189.82000732421875,USD,82.93,Strong,compounder,1.0,0,1.2,yfinance-latest
+2026-12-18,2,ANET,"Arista Networks, Inc.",226.1999969482422,USD,81.86,Strong,compounder,1.0,0,1.2,yfinance-latest
+2026-12-18,3,PLTR,Palantir Technologies Inc.,204.25999450683594,USD,75.75,Strong,compounder,1.0,0,1.2,yfinance-latest
+2026-12-18,4,STX,Seagate Technology Holdings plc,613.5700073242188,USD,75.58,Strong,compounder,1.0,0,1.2,yfinance-latest
+2026-12-18,5,MU,"Micron Technology, Inc.",806.3699951171875,USD,74.73,Strong,compounder,1.0,0,1.2,yfinance-latest
+2026-12-18,6,MANH,"Manhattan Associates, Inc.",241.75,USD,74.61,Strong,compounder,1.0,0,1.2,yfinance-latest
+2026-12-18,7,AYA.TO,Aya Gold & Silver Inc.,31.549999237060547,CAD,73.62,Strong,compounder,1.0,0,1.2,yfinance-latest
+2026-12-18,8,AAPL,Apple Inc.,337.760009765625,USD,73.33,Strong,cyclical,0.93,0,1.2,yfinance-latest
+2026-12-18,9,RELY,"Remitly Global, Inc.",26.684999465942383,USD,72.77,Strong,growth,1.0,0,1.2,yfinance-latest
+2026-12-18,10,QLYS,"Qualys, Inc.",240.47000122070312,USD,71.76,Strong,cyclical,1.0,0,1.2,yfinance-latest
